@@ -7,7 +7,7 @@ image: /zwierzeta/flamingi/16/flamingi-16.svg
 pdf: /zwierzeta/flamingi/16/flamingi-16.pdf
 alt: "Kolorowanka flamingi – format A4 PDF"
 tags:
-- trudnosc-1
+- trudnosc-3
 - zwierzeta
 - flamingi
 ---

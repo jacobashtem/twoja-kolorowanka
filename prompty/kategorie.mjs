@@ -542,7 +542,39 @@ export const KATEGORIE = {
     ],
     sceny: SCENY.flamingowe, grubosc: DEKORACYJNE, format: 'pion'
   },
-  'zwierzeta/pingwiny':  { warianty: [], sceny: SCENY.brzeg, grubosc: DLA_MALUCHA, format: 'pion' },
+  // PINGWINY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 12 z 48). Tam króluje pucołowaty bajkowy pingwinek: w czapce z pomponem,
+  // w szaliku, w czapce Mikołaja, z sercem, z rozłożonymi skrzydełkami na krze, przy
+  // bałwanku. Obok kilka pingwinów „przyrodniczych" i rodzina pingwinów cesarskich
+  // z czarnymi głowami. Strona mówi „edukacyjne", „poznaj gatunki", „proste wzory od
+  // 3. roku życia" — stąd cesarski z pisklęciem (4) i skalny z czubem (10).
+  //
+  // Pingwin ma jedną sylwetkę, więc oś wariantu to STRÓJ/REKWIZYT i POZA.
+  // KOTWICA: `penguin` + `flippers` + `outlined belly patch`.
+  // RYZYKO CZERNI — jak u pandy: grzbiet i głowa pingwina są czarne Z DEFINICJI (obecny
+  // liść 45 ma lite czarne głowy). Przy tygrysach „outlined stripes" zadziałało (5/5
+  // obejrzanych czystych), więc tu analogicznie stoi „outlined belly patch": model
+  // dostaje granicę brzucha do narysowania kreską zamiast pleców do zalania.
+  // Wariant 3 (ślizg na brzuchu) to poza leżąca — whimsy ich nie lubi, ale to obrazek,
+  // z którego pingwin jest znany; odsiać w selekcji, jeśli wyjdzie do góry nogami.
+  // `brzeg` odpadł: trzciny, lilie wodne i „standing on one leg" to świat czapli.
+  'zwierzeta/pingwiny': {
+    warianty: [
+      'a chubby baby penguin with a big round head, a small beak, short flippers and a round outlined belly patch, standing with its flippers out',
+      'a penguin with a round outlined belly patch wearing a knitted hat with a pompom and a long scarf',
+      'a penguin sliding on its belly across the ice with its flippers stretched back and its feet up behind',
+      'a tall emperor penguin with a long slim beak and an outlined belly patch, standing upright with a small fluffy chick resting on its feet',
+      'a penguin with a round outlined belly patch waddling with its flippers spread wide and one foot lifted',
+      'two penguins facing each other with their beaks touching and a small heart above them',
+      'a penguin with a round outlined belly patch holding a fish in its beak',
+      'a penguin on ice skates with its flippers out for balance and a scarf flying behind',
+      'a penguin with a round outlined belly patch standing beside a small snowman with a carrot nose',
+      'a rockhopper penguin with a tuft of spiky feathers on its head, hopping with both feet off the ground',
+      'a penguin with a round outlined belly patch hugging a big heart with both flippers',
+      'a penguin with a round outlined belly patch wearing a Santa hat and holding a wrapped gift box with a bow'
+    ],
+    sceny: SCENY.polarne, grubosc: DLA_MALUCHA, format: 'pion'
+  },
 
   // ══ WODNE ══════════════════════════════════════════════════════════════════
   'zwierzeta/ryby': {
