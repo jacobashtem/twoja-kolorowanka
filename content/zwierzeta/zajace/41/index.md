@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/41/zajace-41.svg
 pdf: /zwierzeta/zajace/41/zajace-41.pdf
 alt: "Kolorowanka do druku zajace"
 tags:
-- trudnosc-2
+- trudnosc-8
 - zwierzeta
 - zajace
 ---

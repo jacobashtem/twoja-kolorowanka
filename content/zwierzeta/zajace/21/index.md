@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/21/zajace-21.svg
 pdf: /zwierzeta/zajace/21/zajace-21.pdf
 alt: "zajace kolorowanka dla dzieci"
 tags:
-- trudnosc-8
+- trudnosc-4
 - zwierzeta
 - zajace
 ---

@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/14/zajace-14.svg
 pdf: /zwierzeta/zajace/14/zajace-14.pdf
 alt: "Edukacyjna kolorowanka zajace do wydruku"
 tags:
-- trudnosc-10
+- trudnosc-4
 - zwierzeta
 - zajace
 ---

@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/26/zajace-26.svg
 pdf: /zwierzeta/zajace/26/zajace-26.pdf
 alt: "Darmowa kolorowanka zajace do druku PDF"
 tags:
-- trudnosc-3
+- trudnosc-5
 - zwierzeta
 - zajace
 ---

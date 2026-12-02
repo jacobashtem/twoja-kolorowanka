@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/1/zajace-1.svg
 pdf: /zwierzeta/zajace/1/zajace-1.pdf
 alt: "Kolorowanka zajace"
 tags:
-- trudnosc-5
+- trudnosc-2
 - zwierzeta
 - zajace
 ---

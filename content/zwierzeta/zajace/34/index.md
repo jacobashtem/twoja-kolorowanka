@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/34/zajace-34.svg
 pdf: /zwierzeta/zajace/34/zajace-34.pdf
 alt: "Kolorowanka zajace – format A4 PDF"
 tags:
-- trudnosc-10
+- trudnosc-6
 - zwierzeta
 - zajace
 ---
