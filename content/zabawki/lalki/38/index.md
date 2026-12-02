@@ -7,7 +7,7 @@ image: /zabawki/lalki/38/lalki-38.svg
 pdf: /zabawki/lalki/38/lalki-38.pdf
 alt: "Kolorowanki lalki"
 tags:
-- trudnosc-8
+- trudnosc-5
 - zabawki
 - lalki
 ---

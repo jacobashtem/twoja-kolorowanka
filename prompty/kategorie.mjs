@@ -1791,7 +1791,39 @@ export const KATEGORIE = {
   'dom':                       { warianty: [], sceny: SCENY.krajobraz,grubosc: DLA_DZIECKA, format: 'poziom' },
   'telefon':                   { warianty: [], sceny: SCENY.przedmiot,grubosc: DLA_DZIECKA, format: 'pion' },
   'kredka':                    { warianty: [], sceny: SCENY.przedmiot,grubosc: DLA_MALUCHA, format: 'pion' },
-  'zabawki/lalki':             { warianty: [], sceny: SCENY.przedmiot,grubosc: DEKORACYJNE, format: 'pion' },
+  // LALKI (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 20 z 50). Tam jest prawie wyłącznie JEDNA lalka, stojąca przodem, na białej
+  // kartce; rodziny: szmacianka z dłońmi-rękawiczkami, pucołowata lalka-bobas, lalka
+  // „modna" z długimi włosami i falbaniastą sukienką, lalka w kapeluszu, lalka w stroju
+  // ludowym/kimonie. Strona obiecuje „lalki w różnych strojach, sukienki, akcesoria".
+  //
+  // To POSTAĆ LUDZKA, więc (księga, rozdz. 2) różnicują ją wyłącznie: włosy o zamkniętym
+  // kształcie, strój, rekwizyt i poza. Żadnych słów o masie ciała. Jedyny wyjątek od
+  // ludzkiej sylwetki to matrioszka (8) — inny obrys, prosta dla malucha.
+  // Każdy wariant zaczyna się od `a ... doll`, bo bez tego wychodzi po prostu dziewczynka.
+  //
+  // Kuzyni: `fantasy/ksiezniczki` (bez korony, tiary i sukni balowej), `fantasy/wrozki`
+  // (bez skrzydeł — obecna galeria ma dwie skrzydlate lalki, świadomie ich nie odtwarzam),
+  // `zwierzeta/mis` (miś tylko raz, mały, w rękach lalki — to jedyna druga buzia w zestawie).
+  // Bez wzorów typu paski/kratka/grochy na ubraniach: co drugie pole wychodzi czarne.
+  // Bez marek i lalek z nazwami własnymi; lalka „modna" jest dziecięca, nie dorosła.
+  'zabawki/lalki': {
+    warianty: [
+      'a rag doll with yarn braids tied with bows, round button eyes, mitten hands and a pinafore dress with a big patch pocket, full body fills the frame',
+      'a baby doll with a round head and a single curl on top, wearing a bonnet tied under the chin and a romper with big buttons, sitting with its legs stretched out, full body fills the frame',
+      'a doll with two big round hair buns, a dress with a round collar and a wide puffy skirt, and strap shoes, standing with her arms out, full body fills the frame',
+      'a doll with long wavy hair down to her waist, a headband with a flower and a dress with three layers of ruffles, holding her skirt out with both hands, full body fills the frame',
+      'a doll with a short bob under a wide-brimmed hat with a ribbon, wearing a coat with big round buttons and ankle boots, full body fills the frame',
+      'a doll with two high pigtails wearing dungarees with a heart-shaped pocket over a plain T-shirt and sneakers, waving one hand, full body fills the frame',
+      'a ballerina doll with her hair in a top bun, a tutu skirt and ribbon-laced ballet shoes, standing on tiptoe with one arm raised, full body fills the frame',
+      'a wooden nesting doll with a rounded egg-shaped body, a headscarf tied under the chin and one big flower painted on its front, the doll fills the frame',
+      'a doll in a long nightgown and a nightcap with a pompom, hugging a small teddy bear, full body fills the frame',
+      'a doll with curly hair and a big bow on top, wearing a party dress with puff sleeves and a wide sash, holding a small handbag, full body fills the frame',
+      'a doll in a raincoat with a hood and rubber boots, holding an open umbrella, full body fills the frame',
+      'a doll with one long braid over her shoulder and a flower wreath on her head, wearing a folk dress with an apron and laced boots, full body fills the frame'
+    ],
+    sceny: SCENY.lalkowe, grubosc: DEKORACYJNE, format: 'pion'
+  },
   'znaki-drogowe':             { warianty: [], sceny: SCENY.ulica,    grubosc: DLA_MALUCHA, format: 'pion' },
 
   // ══ PORY ROKU ══════════════════════════════════════════════════════════════

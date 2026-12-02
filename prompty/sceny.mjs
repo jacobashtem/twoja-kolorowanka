@@ -882,6 +882,28 @@ export const SCENY = {
     'placed on a round mat with a ribbon beside it'
   ],
 
+  // ── Lalkowe: pula własna `zabawki/lalki` (2026-12-02) ───────────────────────
+  // Wszystkie pozycje PRZYIMKOWE, bez czasownika — poza (siedzi, stoi na palcach, macha)
+  // siedzi w wariancie i czasownik sceny by jej przeczył. Cztery z dwunastu na białym
+  // tle (1–4), różnie sformułowane: obecna galeria ze stocka to niemal wyłącznie lalka
+  // na pustej kartce. Reszta to pokój dziecięcy i rzeczy lalki — domek, wózek, szafa
+  // z ubrankami, herbatka — bo strona obiecuje „sukienki, akcesoria, zabawkowe domki".
+  // Rekwizyty bez buzi (żadnych pluszaków w tle): każda druga twarz to ryzyko odrzutu.
+  lalkowe: [
+    'alone on a plain white background',
+    'centred on an empty white page',
+    'on a plain white background with a few small hearts and stars around it',
+    'on a plain white background with one big flower on each side',
+    'on a toy shelf beside a spinning top and a stack of plain building blocks',
+    'beside a doll house with a pointed roof and a round window',
+    'next to a doll pram with a hood and four small wheels',
+    'on a bed with two big pillows and a folded blanket',
+    'beside a small round table set with a teapot and two cups',
+    'beside an open toy chest with a ball and building blocks inside',
+    'beside an open wardrobe with three little dresses on hangers',
+    'beside an open gift box with a big ribbon bow and tissue paper'
+  ],
+
   runo: [
     'growing in a cluster among fallen leaves',
     'sprouting beside a mossy tree stump',
