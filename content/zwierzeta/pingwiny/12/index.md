@@ -7,7 +7,7 @@ image: /zwierzeta/pingwiny/12/pingwiny-12.svg
 pdf: /zwierzeta/pingwiny/12/pingwiny-12.pdf
 alt: "kolorowanka do druku pingwiny PDF"
 tags:
-- trudnosc-1
+- trudnosc-2
 - zwierzeta
 - pingwiny
 ---
