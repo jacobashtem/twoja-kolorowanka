@@ -7,7 +7,7 @@ image: /zwierzeta/tygrysy/15/tygrysy-15.svg
 pdf: /zwierzeta/tygrysy/15/tygrysy-15.pdf
 alt: "tygrysy kolorowanka dla dzieci"
 tags:
-- trudnosc-5
+- trudnosc-4
 - zwierzeta
 - tygrysy
 ---

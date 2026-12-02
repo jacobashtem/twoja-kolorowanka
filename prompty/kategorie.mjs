@@ -327,7 +327,38 @@ export const KATEGORIE = {
     ],
     sceny: SCENY.sawanna, grubosc: DLA_DZIECKA, format: 'pion'
   },
-  'zwierzeta/tygrysy': { warianty: [], sceny: SCENY.egzotyka, grubosc: DLA_DZIECKA, format: 'pion' },
+  // TYGRYSY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 50). Strona celuje w „tygryska" (H2 i FAQ mówią o małym tygrysku),
+  // a galeria to głównie słodki tygrysek siedzący albo stojący, rzadziej dorosły tygrys
+  // w marszu, sama głowa, tygrysek w dżungli albo na łące. Stąd 7 z 12 wariantów to
+  // młode, a strona obiecuje „realistyczne i słodkie" — dorosłe są w 3, 4, 6, 9.
+  //
+  // Tygrys ma jedną sylwetkę, więc oś wariantu to WIEK i POZA (jak u pandy i lwa).
+  // Poz leżących na boku nie ma; jedyna leżąca (9) jest „na brzuchu z głową w górze".
+  //
+  // KOTWICA: PASKI — bez nich tygrys to lew bez grzywy albo kot, a obie kategorie są
+  // w serwisie. RYZYKO CZERNI: paski to jedyna cecha, a model lubi je zalewać (obecne
+  // liście 21 i 45 mają lite czarne pręgi). Dlatego wszędzie stoi `outlined stripes` —
+  // twierdzenie, nie zakaz. Jeśli seria wyjdzie czarna, winny będzie ten wybór słowa,
+  // nie styl. Nigdzie nie ma „mane" (lew) ani „spots" (lampart; obecny liść 1 to
+  // w rzeczywistości lampart z lodem).
+  'zwierzeta/tygrysy': {
+    warianty: [
+      'a baby tiger cub with a big round head, round ears, oversized paws and outlined stripes, sitting with its head tilted',
+      'a tiger cub with outlined stripes walking with one front paw lifted and its long tail curled up',
+      'a big adult tiger with outlined stripes and thick cheek fur, walking in profile with its long tail curved behind',
+      'a tiger with outlined stripes roaring with its mouth wide open and its head raised',
+      'a tiger head seen from the front with round ears, fluffy cheek fur, long whiskers and outlined stripes on its forehead',
+      'a mother tiger with outlined stripes nuzzling a small cub that sits between her front paws',
+      'two tiger cubs with outlined stripes playing, one pouncing on the tail of the other',
+      'a tiger cub with outlined stripes crouching to play, front paws stretched forward and tail up in the air',
+      'a tiger with outlined stripes resting on its belly with its front paws crossed and its head held high',
+      'a friendly cartoon tiger with outlined stripes standing on its back legs and waving one paw',
+      'a tiger cub with outlined stripes sitting and licking an ice cream cone held in its front paws',
+      'a tiger cub with outlined stripes reaching up with one paw toward a butterfly'
+    ],
+    sceny: SCENY.dzungla, grubosc: DLA_DZIECKA, format: 'pion'
+  },
   // PANDY (Delfina, 2026-11-14).
   //
   // Panda to jedno ciało i jedna sylwetka — rasą ani budową się jej nie zróżnicuje.
@@ -1421,8 +1452,40 @@ export const KATEGORIE = {
     ],
     sceny: SCENY.dyniowe, grubosc: DLA_MALUCHA, format: 'pion'
   },
-  // `runo`, nie `las` — leśne sceny zwierzęce każą grzybowi chodzić i węszyć.
-  'rosliny/grzyby': { warianty: [], sceny: SCENY.runo,    grubosc: DLA_DZIECKA, format: 'pion' },
+  // GRZYBY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 50). Tam króluje muchomor w kropki — pojedynczy albo w kępce po 3–4 —
+  // a obok: domek-grzyb, grzyb z buzią, grzyby na pniu, kępka z liśćmi i paprocią oraz
+  // jeden arkusz drobnych grzybków. FAQ obiecuje „borowiki, kurki i maślaki" oraz
+  // „bajkowe grzybki z uśmiechniętymi buziami", a strona jest „dla dzieci i dorosłych".
+  //
+  // Oś sylwetki to KSZTAŁT KAPELUSZA I TRZONU: kopuła w kropki (muchomor), bułka na
+  // beczce (borowik), lejek (kurka), płaski parasol na cienkiej nodze (kania), dzwonki
+  // w wiązce (opieńki). Maślak wypadł — w konturze to borowik. Do tego układy: kępka,
+  // koszyk, domek, postać. Wariant 12 jest dla starszych: wzór „big simple", nie mandala.
+  //
+  // Kuzyni: parasol i drzewo (stąd `mushroom`/`toadstool` w każdym wariancie).
+  // RYZYKO CZERNI: blaszki pod kapeluszem wychodzą gęstym sztrychem (obecne liście 45
+  // i 49) — słowo „gills" jest tylko raz i jako „a few long gills". Ślimak (11) to jedyna
+  // druga istota w zestawie.
+  // `runo` odpadło: jego sceny mają czasownik „growing/sprouting", a domek, koszyk
+  // i grzybek-postać nie rosną — stąd własna pula przyimkowa `grzybowe`.
+  'rosliny/grzyby': {
+    warianty: [
+      'a big toadstool mushroom with a wide domed cap covered in round spots, a frilly ring on its thick stem and a bulb at the base',
+      'a porcini mushroom with a fat barrel-shaped stem and a smooth rounded bun-shaped cap',
+      'two chanterelle mushrooms shaped like funnels with wavy edges and ridges running down their stems',
+      'a cluster of three toadstool mushrooms of different heights with round spots on their caps',
+      'a tall slender parasol mushroom with a wide flat cap with a bump in the middle and a ring on its long thin stem',
+      'a mushroom house with a spotted cap for a roof, a round door, two little windows and a small chimney',
+      'a smiling mushroom character with big eyes on its stem, little arms and a spotted cap like a hat, waving one hand',
+      'a wicker basket with a handle, full of mushrooms with round caps',
+      'a bunch of five small mushrooms with bell-shaped caps growing together on an old tree stump',
+      'a mushroom with a wide cap turned up like an umbrella, a few long gills underneath and a slim curved stem',
+      'a snail sitting on top of the big round cap of a mushroom',
+      'a decorative mushroom with a big cap divided into sections filled with big simple patterns of dots, swirls and petals'
+    ],
+    sceny: SCENY.grzybowe, grubosc: DLA_DZIECKA, format: 'pion'
+  },
 
   // ══ JEDZENIE ═══════════════════════════════════════════════════════════════
   // TORTY (Delfina, 2026-11-14: „w różnych okolicznościach, o różnych stylach, niektóre

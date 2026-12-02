@@ -7,7 +7,7 @@ image: /zwierzeta/tygrysy/29/tygrysy-29.svg
 pdf: /zwierzeta/tygrysy/29/tygrysy-29.pdf
 alt: "Malowanka tygrysy do druku A4"
 tags:
-- trudnosc-6
+- trudnosc-5
 - zwierzeta
 - tygrysy
 ---
