@@ -67,6 +67,27 @@ export const SCENY = {
     'in a greenhouse with rows of seedling pots and a watering can'
   ],
 
+  // ── Chomicze: pula własna `zwierzeta/chomiki` (2026-12-02) ──────────────────
+  // Trzy sceny na białym tle (1–3) — obecna galeria to głównie chomik na pustej kartce,
+  // a kategoria jest dla malucha. Reszta to świat klatki (poidełko, drabinka, trociny,
+  // mostek) i ogródek. Wszystkie przyimkowe. Świadomie NIE ma prętów klatki: kratka
+  // przed zwierzakiem to gęste linie przez cały rysunek. Bez kłębka wełny (kot) i sera
+  // (mysz).
+  chomicze: [
+    'alone on a plain white background',
+    'on a plain white background with a few sunflower seeds around it',
+    'on a plain white background with small hearts and stars around it',
+    'beside a water bottle and a small wooden ladder',
+    'on a bed of wood shavings beside a little wooden bridge',
+    'beside a big sunflower with a few seeds on the ground',
+    'in a meadow with clover leaves and a dandelion',
+    'on a table beside a stack of books and a cup',
+    'among carrot tops and a few round radishes',
+    'beside a pile of nuts and an acorn',
+    'on a soft cushion with a folded blanket',
+    'under a toadstool with daisies around'
+  ],
+
   // ── Podwórko: pula DEDYKOWANA psom ────────────────────────────────────────
   // Druga pula po `zagroda` pisana pod jedno zwierzę i z tego samego powodu, tylko
   // mocniejszego. Psy NIE MOGĄ wziąć `dom`, bo tę pulę wypaliły koty (84 liście) —

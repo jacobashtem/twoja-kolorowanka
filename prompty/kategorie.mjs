@@ -180,7 +180,36 @@ export const KATEGORIE = {
     grubosc: DLA_DZIECKA, format: 'pion'
   },
 
-  'zwierzeta/chomiki': { warianty: [], sceny: SCENY.dom, grubosc: DLA_MALUCHA, format: 'pion' },
+  // CHOMIKI (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 49). Tam dominuje okrągły, pucołowaty chomik siedzący przodem na białej
+  // kartce; obok chomik jedzący ziarno przy słoneczniku, chomik w domku, chomik śpiący
+  // i kilka bardziej „przyrodniczych" z gęstym futrem. FAQ obiecuje: „biegające
+  // w kołowrotku, jedzące nasiona, odpoczywające w domkach, sceny z klatką i zabawkami" —
+  // kołowrotka w obejrzanej części galerii nie było, więc tu jest (3), podobnie kula (7)
+  // i tunel (8).
+  //
+  // Chomik ma jedną sylwetkę — kulkę — więc oś wariantu to CZYNNOŚĆ i REKWIZYT.
+  // KOTWICA: `chubby` + `puffy cheeks` + `tiny round ears`. Kuzyni stoją w rejestrze tuż
+  // obok: mysz (`zwierzeta/myszki`, `myszki`) i świnka — stąd nigdzie nie ma „big ears"
+  // ani „long tail"; ogonek pada raz i jako „tiny stub tail". Królik: bez „long ears".
+  // `dom` odpadł: kłębek wełny, miska i koszyk to rekwizyty kota i psa (84 liście kotów).
+  'zwierzeta/chomiki': {
+    warianty: [
+      'a chubby round hamster with tiny round ears, puffy cheeks and a tiny stub tail, sitting upright with its front paws together',
+      'a chubby hamster with tiny round ears and cheeks stuffed full, holding a sunflower seed in both front paws',
+      'a chubby hamster with tiny round ears and puffy cheeks running inside a round exercise wheel',
+      'a chubby hamster with tiny round ears and puffy cheeks peeking out of a small wooden house with a round doorway',
+      'a chubby hamster with tiny round ears sleeping curled up into a ball with its eyes closed',
+      'a chubby hamster with tiny round ears and puffy cheeks standing up tall on its hind legs with its nose in the air',
+      'a chubby hamster with tiny round ears and puffy cheeks inside a big round see-through exercise ball',
+      'a chubby hamster with tiny round ears and puffy cheeks crawling out of a round tube tunnel, its front half sticking out',
+      'two chubby hamsters with tiny round ears and puffy cheeks sitting side by side, sharing one big carrot',
+      'a chubby hamster with tiny round ears and puffy cheeks hugging a strawberry as big as its head',
+      'a chubby hamster with tiny round ears and very stuffed cheeks sitting in a round food bowl full of seeds',
+      'a friendly cartoon hamster with tiny round ears and puffy cheeks wearing a little bow tie and waving one paw'
+    ],
+    sceny: SCENY.chomicze, grubosc: DLA_MALUCHA, format: 'pion'
+  },
   'zwierzeta/myszki': { warianty: [], sceny: SCENY.dom, grubosc: DLA_MALUCHA, format: 'pion' },
   'zwierzeta/swinki': { warianty: [], sceny: SCENY.dom, grubosc: DLA_MALUCHA, format: 'pion' },
   'myszki':           { warianty: [], sceny: SCENY.dom, grubosc: DLA_MALUCHA, format: 'pion' },

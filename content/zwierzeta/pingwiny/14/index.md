@@ -7,7 +7,7 @@ image: /zwierzeta/pingwiny/14/pingwiny-14.svg
 pdf: /zwierzeta/pingwiny/14/pingwiny-14.pdf
 alt: "Edukacyjna kolorowanka pingwiny do wydruku"
 tags:
-- trudnosc-1
+- trudnosc-2
 - zwierzeta
 - pingwiny
 ---
