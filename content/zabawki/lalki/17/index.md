@@ -7,7 +7,7 @@ image: /zabawki/lalki/17/lalki-17.svg
 pdf: /zabawki/lalki/17/lalki-17.pdf
 alt: "Prosta kolorowanka lalki do kolorowania"
 tags:
-- trudnosc-8
+- trudnosc-4
 - zabawki
 - lalki
 ---

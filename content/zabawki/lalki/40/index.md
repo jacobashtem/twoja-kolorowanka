@@ -7,7 +7,7 @@ image: /zabawki/lalki/40/lalki-40.svg
 pdf: /zabawki/lalki/40/lalki-40.pdf
 alt: "lalki kolorowanki dla dzieci"
 tags:
-- trudnosc-8
+- trudnosc-6
 - zabawki
 - lalki
 ---
