@@ -909,6 +909,27 @@ export const SCENY = {
     'standing at a platform beside stacked luggage'
   ],
 
+  // ── Kolejowe: pula własna `pojazdy/pociagi` (2026-12-02) ────────────────────
+  // Dwanaście zamiast sześciu, bo seria 48 na sześciu scenach daje sztampę. Każda pasuje
+  // i do lokomotywy, i do całego składu, i do pojedynczego wagonu. Trzy na białym tle
+  // (7–9), różnie sformułowane — obecna galeria ze stocka to w większości sam pociąg
+  // na pustej kartce. Miasto, tęcza i łąka z kwiatami są wzięte z obecnych liści.
+  // Bez przejazdu kolejowego (ściąga do kadru samochody) i bez słów „night"/„dark".
+  kolejowe: [
+    'running along rails through open countryside with round trees and fluffy clouds',
+    'standing at a small station platform beside a bench, a round clock and stacked suitcases',
+    'crossing a stone arch bridge over a river',
+    'coming out of a round tunnel mouth in a hillside',
+    'rolling along rails past mountains with snowy peaks and a few pine trees',
+    'passing a railway signal post and a small signal cabin',
+    'alone on a plain white background',
+    'centred on an empty white page, on a short piece of straight track',
+    'on a plain white background with a few small round clouds above it',
+    'rolling along rails past city buildings with rows of windows under a smiling sun',
+    'running along rails under a wide rainbow with two round clouds',
+    'on a curved track through a meadow of big daisies'
+  ],
+
   brzeg: [
     'wading in shallow water among tall reeds',
     'standing on one leg on a sandbank',

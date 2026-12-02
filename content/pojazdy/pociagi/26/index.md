@@ -7,7 +7,7 @@ image: /pojazdy/pociagi/26/pociagi-26.svg
 pdf: /pojazdy/pociagi/26/pociagi-26.pdf
 alt: "Darmowa kolorowanka pociagi do druku PDF"
 tags:
-- trudnosc-4
+- trudnosc-5
 - pojazdy
 - pociagi
 ---

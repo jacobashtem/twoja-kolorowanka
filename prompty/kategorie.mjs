@@ -1155,7 +1155,40 @@ export const KATEGORIE = {
   'pojazdy/lamborghini': { warianty: [], sceny: SCENY.droga, grubosc: DLA_DZIECKA, format: 'poziom' },
   // Pociąg jeździ po torach, nie po drodze — w puli `droga` czekałby na przejeździe
   // kolejowym, czyli sam na siebie.
-  'pojazdy/pociagi':     { warianty: [], sceny: SCENY.tory,  grubosc: DLA_DZIECKA, format: 'poziom' },
+  //
+  // POCIĄGI (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 40 z 80). Rodziny motywów, które tam są i które strona obiecuje w opisie/FAQ:
+  //   PAROWOZY (1–4) — zdecydowana większość obecnej galerii, najczęściej sam parowóz z boku
+  //   NOWOCZESNE (5–7) — szybki ekspres, skład podmiejski, lokomotywa spalinowa
+  //   WAGONY I SKŁADY (8, 11, 12) — towarowy, zabawkowy z wagonikami, pojedynczy wagon
+  //   BAJKOWE (9, 10) — lokomotywa z buzią, zwierzak-maszynista
+  //
+  // KOTWICA: słowo `locomotive` albo `train` w każdym wariancie + tory w scenie. Kuzyni:
+  //   • tramwaj  → bez „pantograph", „overhead wires", „tram", „street"
+  //   • autobus  → bez „double-decker" i „coach" (piętrowy wagon z obecnej galerii wypadł
+  //                właśnie dlatego), wagon to zawsze `train car`
+  //   • powóz    → bez „carriage"
+  //   • wóz strażacki → bez samego „engine"
+  // Para jest opisana jako „white", a towar to kłody i beczki, nie węgiel — kopiec węgla
+  // w tendrze wychodzi litą czernią (widać to na obecnym liściu 79).
+  // Bez nazw własnych i marek (Pendolino z FAQ, bajkowe lokomotywy z imionami).
+  'pojazdy/pociagi': {
+    warianty: [
+      'a steam locomotive with a tall chimney, a round boiler, a driver cab at the back and big spoked wheels joined by a rod, puffing round white clouds of steam',
+      'a small chunky toy-like steam locomotive with a short fat boiler, a wide funnel chimney and four big round wheels',
+      'a steam locomotive pulling a passenger train car with a row of arched windows, round white puffs of steam rising from its chimney',
+      'an old western steam locomotive with a big funnel-shaped chimney, a pointed cowcatcher at the front and a bell on top of its boiler',
+      'a sleek high-speed train with a long pointed nose, a slanted windscreen and a long row of windows',
+      'a modern commuter train with a rounded front, a wide windscreen, sliding double doors and square windows',
+      'a boxy diesel locomotive with a flat front, two square windscreens, round buffers and a row of side vents',
+      'a freight train with a small locomotive pulling open wagons piled with logs and big round barrels',
+      'a friendly cartoon steam locomotive with big round eyes and a wide smile on the front of its boiler',
+      'a little steam locomotive with a happy bear in a driver cap waving from the cab window',
+      'a toy train with a small locomotive pulling three open wagons, one carrying building blocks, one a teddy bear and one a stack of gift boxes',
+      'a long passenger train car with a curved roof, a row of square windows, a door at each end and small wheels underneath'
+    ],
+    sceny: SCENY.kolejowe, grubosc: DLA_DZIECKA, format: 'poziom'
+  },
 
   // ══ POWIETRZE I KOSMOS ═════════════════════════════════════════════════════
   // Kuzyni, których trzeba unikać: śmigłowiec (słowo „rotor", śmigło NA GÓRZE), rakieta
