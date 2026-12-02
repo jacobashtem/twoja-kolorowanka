@@ -7,7 +7,7 @@ image: /zabawki/prezenty/23/prezenty-23.svg
 pdf: /zabawki/prezenty/23/prezenty-23.pdf
 alt: "Kolorowanka do druku prezenty"
 tags:
-- trudnosc-6
+- trudnosc-4
 - zabawki
 - prezenty
 ---
