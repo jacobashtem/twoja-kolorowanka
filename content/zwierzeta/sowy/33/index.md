@@ -7,7 +7,7 @@ image: /zwierzeta/sowy/33/sowy-33.svg
 pdf: /zwierzeta/sowy/33/sowy-33.pdf
 alt: "sowy kolorowanka dla dzieci"
 tags:
-- trudnosc-1
+- trudnosc-5
 - zwierzeta
 - sowy
 ---

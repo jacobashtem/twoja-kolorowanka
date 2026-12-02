@@ -7,7 +7,7 @@ image: /zwierzeta/sowy/30/sowy-30.svg
 pdf: /zwierzeta/sowy/30/sowy-30.pdf
 alt: "kolorowanka do druku sowy PDF"
 tags:
-- trudnosc-10
+- trudnosc-4
 - zwierzeta
 - sowy
 ---

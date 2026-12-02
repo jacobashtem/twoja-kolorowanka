@@ -7,7 +7,7 @@ image: /zwierzeta/sowy/1/sowy-1.svg
 pdf: /zwierzeta/sowy/1/sowy-1.pdf
 alt: "Kolorowanka sowy"
 tags:
-- trudnosc-1
+- trudnosc-2
 - zwierzeta
 - sowy
 ---

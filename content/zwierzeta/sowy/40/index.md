@@ -7,7 +7,7 @@ image: /zwierzeta/sowy/40/sowy-40.svg
 pdf: /zwierzeta/sowy/40/sowy-40.pdf
 alt: "sowy kolorowanki dla dzieci"
 tags:
-- trudnosc-3
+- trudnosc-5
 - zwierzeta
 - sowy
 ---
