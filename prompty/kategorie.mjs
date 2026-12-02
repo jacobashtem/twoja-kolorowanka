@@ -258,7 +258,37 @@ export const KATEGORIE = {
   'zwierzeta/niedzwiedzie':{ warianty: [], sceny: SCENY.las, grubosc: DLA_DZIECKA, format: 'pion' },
   'zwierzeta/zajace':      { warianty: [], sceny: SCENY.las, grubosc: DLA_DZIECKA, format: 'pion' },
   // Sowa przysiada, nie brodzi w trawie — pula ptasia pasuje lepiej niż leśna.
-  'zwierzeta/sowy':        { warianty: [], sceny: SCENY.niebo, grubosc: DEKORACYJNE, format: 'pion' },
+  // SOWY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 50). Tam dominuje pucołowata sówka na gałęzi, często z księżycem
+  // i gwiazdkami; poza tym sowa w locie, sowa wśród jesiennych liści i żołędzi, sowa
+  // „przyrodnicza" na konarze i jedna sowa wypełniona wzorem (mandala). Strona obiecuje
+  // „realistyczne i bajkowe", „różne gatunki" i ma sekcję „Sowy jako symbol mądrości" —
+  // stąd sowa w okularach z książką (6) i w birecie (7).
+  //
+  // Oś sylwetki: pióropusze na głowie albo ich brak (puchacz 3 / płomykówka 2 / sowa
+  // śnieżna 11), wielkość (pisklę 5), poza (lot 4, dziupla 8, sen 9), rodzina (10).
+  // KOTWICA: słowo `owl` + dziób/szpony/skrzydła w opisie. Okrągła głowa z „uszami"
+  // i wielkimi oczami to dla stylów zabawkowych KOT — dlatego przy wariantach
+  // z pióropuszami stoi `hooked beak`, a nigdzie nie ma słów „ears" ani „whiskers".
+  // Wariant 10 ma trzy buzie (ryzyko), wariant 12 jest dla starszych — wzór „big simple",
+  // nie drobna mandala jak na obecnym liściu 45 (ta wychodzi gęstym sztrychem).
+  'zwierzeta/sowy': {
+    warianty: [
+      'a round chubby owl with big round eyes, two small feather tufts on its head, a small hooked beak and scalloped feathers on its chest, perched on a branch',
+      'a barn owl with a heart-shaped face, a smooth round head and long legs, standing upright on a wooden post',
+      'a great horned owl with two tall pointed feather tufts, a hooked beak and big talons, perched on a thick branch with its wings folded',
+      'an owl in flight with its broad wings spread wide and its talons stretched forward',
+      'a tiny fluffy baby owl with a big round head, huge eyes and a small hooked beak, sitting on a twig',
+      'a wise owl wearing round glasses, holding an open book in its wings',
+      'an owl in a square graduation cap with a tassel, holding a rolled scroll under one wing',
+      'an owl peeking out of a round hollow in a tree trunk',
+      'a sleeping owl with closed eyes and its head tucked down, perched on a branch',
+      'a mother owl with two small owlets huddled beside her on one branch',
+      'a snowy owl with a smooth round head, a small hooked beak and thick feathered feet, standing on a rock',
+      'a decorative owl with big simple patterns of petals, dots and teardrops on its chest and wings, perched on a branch'
+    ],
+    sceny: SCENY.sowie, grubosc: DEKORACYJNE, format: 'pion'
+  },
 
   // ══ ZWIERZĘTA EGZOTYCZNE ═══════════════════════════════════════════════════
   // LWY (Delfina, 2026-11-14). Strona obiecuje „edukacyjne i bajkowe" oraz ma sekcję
@@ -1748,7 +1778,37 @@ export const KATEGORIE = {
       }
     }
   },
-  'zabawki/prezenty':          { warianty: [], sceny: SCENY.swieto, grubosc: DLA_MALUCHA, format: 'pion' },
+  // PREZENTY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 50). Rodziny, które tam są: jedno pudełko z kokardą, stos pudełek,
+  // pudełka we wzory (serca, gwiazdki), worek prezentów, prezent wśród liści, prezenty pod
+  // choinką i przy kominku, zwierzak urodzinowy z paczkami, auto z prezentami na dachu,
+  // arkusze drobnych walentynkowych ikon (tych NIE odtwarzam — to nie prezent, tylko
+  // zbiór ikonek, a „serce" ma własną kategorię).
+  //
+  // Pudełko to prostopadłościan, więc oś wariantu to KSZTAŁT OPAKOWANIA i UKŁAD paczek:
+  // sześcian, wieża, okrągłe pudło, serce, torba, worek, cukierek. Okazja (urodziny,
+  // Boże Narodzenie, walentynki) wchodzi SCENĄ, nie wariantem.
+  // Kuzyni: `jedzenie/torty` (bez tortu i świeczek), `serce` (serce tylko jako kształt
+  // pudełka, raz), `zwierzeta/mis` (miś raz, wychyla się z pudełka).
+  // BEZ NAPISÓW: obecny liść 49 ma „FOR YOU" na paczkach — u nas bilecik jest „blank",
+  // żadnych etykiet. Wzór na papierze to „big stars", nie paski ani kratka (czerń).
+  'zabawki/prezenty': {
+    warianty: [
+      'one big gift box with a lid, a wide ribbon around it and a big looped bow on top',
+      'a tall tower of four gift boxes of different sizes stacked one on another, with a bow on the top one',
+      'a round hat-box gift with a lid, a ribbon around it and a big bow on top',
+      'three gift boxes side by side, one tall and narrow, one wide and flat, one small cube, each with a different bow',
+      'an open gift box with its lid tilted to one side and a teddy bear peeking out over the edge',
+      'a gift bag with two rope handles, a blank tag on a string and tissue paper sticking out of the top',
+      'a big sack tied with a cord, full of gift boxes with a few boxes spilling out beside it',
+      'a heart-shaped gift box with a lid and a ribbon bow on top',
+      'a gift box wrapped in paper with big stars, a wide ribbon and a huge bow with long curly tails',
+      'a smiling gift box character with big eyes, little arms and legs and a bow on its head, waving one hand',
+      'a gift wrapped like a big candy, twisted at both ends and tied with two ribbon bows',
+      'a little toy car carrying three gift boxes tied on its roof'
+    ],
+    sceny: SCENY.prezentowe, grubosc: DLA_MALUCHA, format: 'pion'
+  },
   // SERCE (Delfina, 2026-11-27).
   //
   // Serce to symbol, nie przedmiot — sam obrys jest zawsze ten sam, więc oś wariantu to

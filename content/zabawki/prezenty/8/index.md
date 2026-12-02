@@ -7,7 +7,7 @@ image: /zabawki/prezenty/8/prezenty-8.svg
 pdf: /zabawki/prezenty/8/prezenty-8.pdf
 alt: "Darmowa kolorowanka prezenty do druku PDF"
 tags:
-- trudnosc-4
+- trudnosc-3
 - zabawki
 - prezenty
 ---

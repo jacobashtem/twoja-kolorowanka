@@ -251,6 +251,27 @@ export const SCENY = {
     'in front of a tall arched stained glass window with big simple panes'
   ],
 
+  // ── Sowie: pula własna `zwierzeta/sowy` (2026-12-02) ────────────────────────
+  // `niebo` odpadło z tego samego powodu co przy pawiach: każda scena niesie czasownik
+  // („perched", „gliding"), a u sów poza siedzi w wariancie (lot, dziupla, sen).
+  // Tu wszystko jest przyimkowe. Księżyc i gwiazdki są w dwóch scenach, bo to znak
+  // rozpoznawczy obecnej galerii — ale BEZ słów „night", „dark", „sky": to tokeny czerni,
+  // a model i tak wie, że sierp księżyca znaczy noc. Dwie sceny na białym tle (6, 7).
+  sowie: [
+    'under a crescent moon with a few small stars',
+    'in front of a big round moon with two small clouds',
+    'among falling autumn leaves and round acorns',
+    'in a pine forest with a few pine cones',
+    'in front of tall tree trunks with mushrooms at their feet',
+    'alone on a plain white background',
+    'on a plain white background with a few small stars and leaves around it',
+    'in the snow with big snowflakes falling',
+    'above village rooftops with chimneys',
+    'beside an old lantern hanging from a branch',
+    'in front of a wooden barn with a round window',
+    'among big flowers and curling vines'
+  ],
+
   niebo: [
     'perched on a branch heavy with round berries',
     'sitting on a wooden fence post beside a sunflower',
@@ -749,6 +770,27 @@ export const SCENY = {
     'under a string of triangular bunting flags',
     'on a decorated table with a vase of flowers',
     'with confetti and streamers falling around it'
+  ],
+
+  // ── Prezentowe: pula własna `zabawki/prezenty` (2026-12-02) ─────────────────
+  // Okazja siedzi tutaj, nie w wariancie: urodziny (5, 6, 8), Boże Narodzenie (4, 7, 10),
+  // walentynki (12), prezent „bez okazji" (9, 11). Trzy na białym tle (1–3), różnie
+  // sformułowane. Wszystkie przyimkowe — paczka nigdzie nie idzie. Pula `swieto` odpadła,
+  // bo jej scena „beside a wrapped gift box" stawia prezent obok prezentu.
+  // Bez tortu (kuzyn: `jedzenie/torty`) i bez Mikołaja (twarz i broda do zepsucia).
+  prezentowe: [
+    'alone on a plain white background',
+    'centred on an empty white page with a few small stars around it',
+    'on a plain white background with curly ribbons and round confetti dots around it',
+    'under a decorated Christmas tree with round baubles',
+    'surrounded by round balloons on strings',
+    'under a string of triangular bunting flags',
+    'on a round rug beside a fireplace with a stocking hanging from the mantel',
+    'on a table beside a cone party hat and a cupcake',
+    'among big leaves, round berries and a few flowers',
+    'in the snow with big snowflakes falling and a small pine tree',
+    'on a doorstep beside a doormat and a potted plant',
+    'with hearts of different sizes floating around it'
   ],
 
   // ── Serduszkowe: pula DEDYKOWANA kategorii `serce` ─────────────────────────

@@ -7,7 +7,7 @@ image: /zabawki/prezenty/33/prezenty-33.svg
 pdf: /zabawki/prezenty/33/prezenty-33.pdf
 alt: "prezenty kolorowanka dla dzieci"
 tags:
-- trudnosc-8
+- trudnosc-4
 - zabawki
 - prezenty
 ---
