@@ -7,7 +7,7 @@ image: /zwierzeta/sowy/13/sowy-13.svg
 pdf: /zwierzeta/sowy/13/sowy-13.pdf
 alt: "Łatwa kolorowanka sowy dla przedszkolaka"
 tags:
-- trudnosc-1
+- trudnosc-3
 - zwierzeta
 - sowy
 ---
