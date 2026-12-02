@@ -49,41 +49,41 @@ faqs:
 
 
 ---
-## Traktory kolorowanki do druku – siła, technologia i wiejska przygoda
+## Kolorowanki pociągi do druku – wsiadamy i ruszamy w podróż
 
-**Traktory kolorowanki do druku** to doskonały sposób, by połączyć dziecięcą fascynację maszynami z twórczą zabawą. Te potężne pojazdy od lat budzą ciekawość najmłodszych – są duże, hałaśliwe i naprawdę robią wrażenie. Kolorując traktory, dziecko wkracza w świat pracy na roli, uczy się podstaw działania maszyn i poznaje wiejski krajobraz. To świetne połączenie nauki, wyobraźni i zabawy.
+**Kolorowanki pociągi do druku** to gotowy bilet na wyprawę, na którą nie trzeba się pakować. Wystarczy kartka A4 i kilka kredek, a po chwili przez dziecięcy pokój przejeżdża parowóz z kłębami pary, szybki ekspres albo pociąg towarowy z wagonami pełnymi ładunku. Każdą kolorowankę pobierzesz za darmo jako PDF, a jeśli drukarka akurat nie działa, pokolorujesz ją online. Galeria jest ułożona od najprostszych obrazków do najbardziej szczegółowych, więc im niżej, tym więcej do zamalowania.
 
-## Kolorowanki traktory do druku – edukacja przez zabawę
+## Kolorowanka lokomotywa – parowóz z kominem i wielkimi kołami
 
-Nie każda kolorowanka to tylko relaks – **kolorowanki traktory do druku** uczą przez zabawę. Dziecko poznaje nazwy części maszyn, rozwija zdolności manualne i oswaja się z tematami, które na co dzień mogą wydawać się odległe. Zamiast nudnych opowieści o pracy w polu, mamy kolorowankę z traktorem z przyczepą, z siewnikiem albo pługiem – i już można wyjaśniać, jak działa gospodarstwo rolne.
+**Kolorowanka lokomotywa** to klasyka, od której większość dzieci zaczyna. Parowóz ma wszystko, co dobrze się koloruje: wysoki komin, okrągły kocioł, budkę maszynisty i duże koła ze szprychami połączone drążkiem. Do tego kłęby pary, które można zostawić białe albo pomalować na dowolny kolor. Znajdziesz tu parowóz widziany z boku, małą pękatą lokomotywkę jak z zabawkowej kolejki oraz starą lokomotywę z szerokim kominem, dzwonkiem i zgarniaczem z przodu.
 
-## Kolorowanki traktory Ursus do druku – duma z polskiej motoryzacji
+## Kolorowanki pociągi pasażerskie i szybkie ekspresy
 
-Kolorowanie **traktora Ursus** to nie tylko zabawa – to lekcja historii i patriotyzmu. Kultowe czerwone maszyny to symbol polskiego rolnictwa i wspomnienie dawnych czasów. Wiele dzieci zna je z opowieści dziadków lub z wakacji na wsi. Dzięki kolorowankom Ursusów możemy te wspomnienia ożywić i opowiedzieć dziecku historię rodzimej technologii, która zmieniała życie ludzi na przestrzeni dekad.
+Nie każdy pociąg dymi. W tej części są **nowoczesne pociągi**: smukły ekspres z długim, spiczastym przodem, skład podmiejski z rozsuwanymi drzwiami i rzędem okien oraz kanciasta lokomotywa spalinowa z buforami. To dobre obrazki dla dzieci, które znają kolej z własnych podróży i chcą pokolorować pociąg taki, jakim jeżdżą do babci albo nad morze. Proste, długie bryły dają dużo miejsca na paski, numery i własne malowanie wagonów.
 
-## Zabierz dziecko na wirtualną farmę – kolorowanki traktory czekają!
+## Pociąg towarowy i wagony – co jedzie w składzie?
 
-Zanim przejdziesz do galerii, zatrzymaj się i zaproś dziecko do świata wiejskich przygód. **Kolorowanki traktory do druku** mogą być początkiem wielkiej pasji: do rolnictwa, do maszyn, a może nawet do inżynierii. Wydrukuj kilka wersji – z nowoczesnym ciągnikiem, z klasycznym Ursusem, z traktorami leśnymi czy tymi do siana – i obserwuj, jak dziecko eksploruje świat ciężkiej pracy przez kolor.
+Sama lokomotywa to dopiero początek. Na kolorowankach z **pociągiem towarowym** za lokomotywą jadą odkryte wagony z kłodami drewna i beczkami, a obok czeka wagon osobowy z półokrągłym dachem i drzwiami na obu końcach. To świetny pretekst do rozmowy o tym, co przewozi kolej i po co pociągowi tyle wagonów. Dziecko może też policzyć koła, okna i wagony, a potem każdy pomalować innym kolorem.
 
-## Dlaczego dzieci kochają kolorowanki z traktorami?
+## Wesołe pociągi dla najmłodszych – lokomotywa z buzią i miś maszynista
 
-Traktory mają wszystko to, co dzieci uwielbiają: potężne koła, rury, silniki, siłę. Dają poczucie władzy i możliwości – można coś przetransportować, coś zaorać, coś stworzyć. Dzieci widzą w traktorach bohaterów codzienności – nie tak bajkowych jak superbohaterowie, ale realnych i konkretnych. Kolorując traktory, budują szacunek do pracy i do ludzi, którzy dbają o pola, jedzenie i naturę.
+Dla przedszkolaków przygotowaliśmy **bajkowe kolorowanki z pociągami**: uśmiechniętą lokomotywę z wielkimi oczami, parowozik, z którego kabiny macha miś w czapce maszynisty, i zabawkowy pociąg wiozący klocki, pluszaka oraz prezenty. Kreska jest tu gruba, a pola duże, więc poradzi sobie nawet trzylatek. Takie obrazki sprawdzają się też jako laurka albo dekoracja na urodziny małego miłośnika kolei.
 
-## Kolorowanki traktory do druku – wspólne chwile z dzieckiem
+## Pociąg na stacji, w górach i na moście – kolorowanki ze scenką
 
-Kolorowanka to także czas spędzony razem. Wybierzcie kilka ulubionych obrazków, przygotujcie kredki lub flamastry i usiądźcie wspólnie przy stole. To chwila rozmowy, śmiechu i tworzenia. W czasie kolorowania możecie porozmawiać o tym, do czego służy dana maszyna, co robi się wiosną na polu albo jak wygląda życie rolnika. To więcej niż zabawa – to wspólna opowieść o świecie.
+Część kolorowanek pokazuje pociąg **w podróży**: na peronie małej stacji obok ławki, zegara i walizek, na kamiennym moście nad rzeką, przy wyjeździe z tunelu, wśród gór z ośnieżonymi szczytami, pod tęczą albo na łące pełnej stokrotek. Takie scenki dają więcej pracy i więcej kolorów, bo oprócz pociągu jest niebo, drzewa i tory. Jeśli wolisz sam pociąg na białej kartce, takie wersje też tu są – łatwo je wyciąć i przykleić na własny rysunek.
 
-## Ciekawostki o traktorach i pracy na roli
+## Ciekawostki o pociągach i kolei
 
 <ul class="grid grid-cols-1 mb-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-3 text-center text-base md:text-lg font-light max-w-6xl mx-auto">
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-orange-500">Pierwszy traktor z silnikiem spalinowym powstał już w 1892 roku w USA.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-tertiary-400">Traktory Ursus były produkowane w Polsce od 1922 roku.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-yellow-500">Niektóre nowoczesne traktory mają GPS i systemy autonomiczne, jak samochody Tesla.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-sec-500">Największe traktory świata mogą mieć moc ponad 600 koni mechanicznych.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-lime-400">Na świecie organizowane są wyścigi traktorów – to bardzo widowiskowy sport!</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-fuchsia-400">Ciągnik siodłowy i traktor rolniczy to zupełnie inne maszyny – mają inne zadania.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-sky-500">Dzieci na wsi często mają miniaturowe traktory na pedały – to klasyczny prezent.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-red-400">Traktory potrafią jeździć nawet po bardzo grząskim terenie dzięki specjalnym oponom.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-green-600">Traktory leśne są wyposażone w specjalne ramy ochronne i wyciągarki.</li>
-<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-indigo-500">W niektórych bajkach i grach komputerowych traktory to główni bohaterowie – np. Traktor Tom.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-orange-500">Pierwsza publiczna kolej z lokomotywą parową ruszyła w Anglii w 1825 roku.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-tertiary-400">Pierwsza linia kolejowa na dzisiejszych ziemiach polskich połączyła Wrocław z Oławą w 1842 roku.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-yellow-500">Parowóz potrzebuje węgla i wody – wozi je w specjalnym wagonie zwanym tendrem.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-sec-500">Rekord prędkości pociągu na szynach to ponad 574 km/h – ustanowił go francuski TGV w 2007 roku.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-lime-400">Japońskie szybkie pociągi Shinkansen jeżdżą od 1964 roku.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-fuchsia-400">Pociągi magnetyczne nie dotykają toru – unoszą się nad nim dzięki magnesom.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-sky-500">Kolej Transsyberyjska ma ponad 9 tysięcy kilometrów i jest najdłuższą linią kolejową świata.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-red-400">Szyny na większości torów w Europie są od siebie oddalone o 1435 milimetrów.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-green-600">W parowozowni w Wolsztynie wciąż można zobaczyć czynne parowozy.</li>
+<li class="bg-none text-black p-2 flex items-center justify-center font-medium rounded border-4 border-dotted border-indigo-500">Wiersz „Lokomotywa” Juliana Tuwima zna prawie każde polskie dziecko – powstał w 1936 roku.</li>
 </ul>

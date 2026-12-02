@@ -7,7 +7,7 @@ image: /pojazdy/pociagi/12/pociagi-12.svg
 pdf: /pojazdy/pociagi/12/pociagi-12.pdf
 alt: "kolorowanka do druku pociagi PDF"
 tags:
-- trudnosc-3
+- trudnosc-4
 - pojazdy
 - pociagi
 ---
