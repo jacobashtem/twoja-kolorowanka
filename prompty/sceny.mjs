@@ -946,6 +946,26 @@ export const SCENY = {
     'placed on a round mat with a ribbon beside it'
   ],
 
+  // ── Kredkowe: pula własna `kredka` (2026-12-02) ─────────────────────────────
+  // Cztery z dwunastu na białym tle (1–4), różnie sformułowane: obecna galeria ze stocka
+  // to niemal wyłącznie kredka na pustej kartce, a to jest też kolorowanka dla malucha.
+  // Reszta to biurko i szkoła. Wszystkie przyimkowe. Bez długopisu i pisaka w tle
+  // (kuzyni), bez tablicy i zeszytu w linie (litery i gęste linie).
+  kredkowe: [
+    'alone on a plain white background',
+    'centred on an empty white page',
+    'on a plain white background with a few small stars around it',
+    'on a plain white background with curly scribbled lines and small hearts around it',
+    'on a desk beside an open sketchbook with blank pages',
+    'beside a sheet of paper with a drawn sun and a little house',
+    'under a wide rainbow with two round clouds',
+    'beside a stack of books with an apple on top',
+    'among big flowers and leaves',
+    'beside a school backpack with a round pocket',
+    'on a table beside a pair of round-tipped scissors and a glue stick',
+    'with round paint splats and dots around it'
+  ],
+
   // ── Lalkowe: pula własna `zabawki/lalki` (2026-12-02) ───────────────────────
   // Wszystkie pozycje PRZYIMKOWE, bez czasownika — poza (siedzi, stoi na palcach, macha)
   // siedzi w wariancie i czasownik sceny by jej przeczył. Cztery z dwunastu na białym
