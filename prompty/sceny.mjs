@@ -1057,6 +1057,26 @@ export const SCENY = {
     'on a curved track through a meadow of big daisies'
   ],
 
+  // ── Polarne: pula własna `zwierzeta/pingwiny` (2026-12-02) ──────────────────
+  // Kra, góry lodowe, igloo, śnieg — to, co stoi za pingwinem w obecnej galerii.
+  // Wszystkie przyimkowe. Zorza jest opisana kształtem („wavy"), bez „night"/„dark".
+  // Dwie sceny na białym tle (6, 7). Bez fok, niedźwiedzi polarnych i innych zwierząt;
+  // ryba jest tylko w jednej scenie i w jednym wariancie.
+  polarne: [
+    'on an ice floe with pointed icebergs behind',
+    'in the snow with big snowflakes falling',
+    'beside an igloo with a round doorway',
+    'in front of snowy mountains under a round sun',
+    'beside a round hole in the ice with a fish jumping out',
+    'alone on a plain white background',
+    'on a plain white background with a few snowflakes and small hearts around it',
+    'under wavy northern lights with a few stars',
+    'on a snowy hill beside two small pine trees',
+    'beside a snow-covered rock and a block of ice',
+    'on a shore with round pebbles and gentle waves',
+    'under a string of triangular bunting flags with big snowflakes'
+  ],
+
   // ── Flamingowe: pula własna `zwierzeta/flamingi` (2026-12-02) ───────────────
   // Przyimkowa i tropikalna wersja `brzeg` (niżej): palmy, monstera, laguna, plaża.
   // Dwie sceny na białym tle (6, 7); siódma niesie ananasa i arbuza, bo obecna galeria

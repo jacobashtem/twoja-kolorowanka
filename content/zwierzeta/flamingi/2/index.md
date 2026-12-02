@@ -7,7 +7,7 @@ image: /zwierzeta/flamingi/2/flamingi-2.svg
 pdf: /zwierzeta/flamingi/2/flamingi-2.pdf
 alt: "Kolorowanki flamingi"
 tags:
-- trudnosc-7
+- trudnosc-2
 - zwierzeta
 - flamingi
 ---

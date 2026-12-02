@@ -7,7 +7,7 @@ image: /zwierzeta/flamingi/10/flamingi-10.svg
 pdf: /zwierzeta/flamingi/10/flamingi-10.pdf
 alt: "Kolorowanka z flamingi do pobrania"
 tags:
-- trudnosc-2
+- trudnosc-3
 - zwierzeta
 - flamingi
 ---

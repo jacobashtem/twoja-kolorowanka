@@ -7,7 +7,7 @@ image: /zwierzeta/flamingi/39/flamingi-39.svg
 pdf: /zwierzeta/flamingi/39/flamingi-39.pdf
 alt: "Kolorowanki do druku flamingi"
 tags:
-- trudnosc-10
+- trudnosc-6
 - zwierzeta
 - flamingi
 ---
