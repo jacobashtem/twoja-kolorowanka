@@ -7,7 +7,7 @@ image: /zwierzeta/chomiki/15/chomiki-15.svg
 pdf: /zwierzeta/chomiki/15/chomiki-15.pdf
 alt: "chomiki kolorowanka dla dzieci"
 tags:
-- trudnosc-1
+- trudnosc-3
 - zwierzeta
 - chomiki
 ---

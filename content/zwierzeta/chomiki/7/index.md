@@ -7,7 +7,7 @@ image: /zwierzeta/chomiki/7/chomiki-7.svg
 pdf: /zwierzeta/chomiki/7/chomiki-7.pdf
 alt: "chomiki do druku i pokolorowania"
 tags:
-- trudnosc-1
+- trudnosc-2
 - zwierzeta
 - chomiki
 ---
