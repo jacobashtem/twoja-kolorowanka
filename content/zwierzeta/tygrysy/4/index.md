@@ -7,7 +7,7 @@ image: /zwierzeta/tygrysy/4/tygrysy-4.svg
 pdf: /zwierzeta/tygrysy/4/tygrysy-4.pdf
 alt: "tygrysy kolorowanki dla dzieci"
 tags:
-- trudnosc-6
+- trudnosc-3
 - zwierzeta
 - tygrysy
 ---

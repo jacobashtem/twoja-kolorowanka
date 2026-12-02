@@ -186,6 +186,28 @@ export const SCENY = {
     'on an open plain with round clouds and a rainbow above'
   ],
 
+  // ── Dżungla: pula własna `zwierzeta/tygrysy` (2026-12-02) ───────────────────
+  // `egzotyka` odpadła: ma sześć scen, każda z czasownikiem („resting", „drinking"),
+  // a u tygrysów poza siedzi w wariancie; do tego jedna stawia tygrysa na sawannie
+  // z akacjami, czyli w krajobrazie lwa. Tu wszystko jest przyimkowe i azjatyckie:
+  // bambus, liany, wodospad, a na koniec śnieg dla tygrysa syberyjskiego.
+  // Dwie sceny na białym tle (10, 11) — w obecnej galerii to częsty układ.
+  // Bez innych zwierząt: druga istota w kadrze to druga twarz do zepsucia.
+  dzungla: [
+    'among big jungle leaves and hanging vines',
+    'beside a clump of bamboo stalks',
+    'on a flat rock beside a waterfall',
+    'beside a river with reeds and round stepping stones',
+    'in tall grass with a few big flowers',
+    'under a palm tree with a big round sun',
+    'in front of a cave mouth in a rocky hillside',
+    'beside a fallen log with a few mushrooms',
+    'in a meadow with round clouds and a smiling sun',
+    'alone on a plain white background',
+    'on a plain white background with a few small stars and hearts around it',
+    'in the snow with pine trees behind'
+  ],
+
   egzotyka: [
     'resting on a warm flat rock under the sun',
     'walking through tall savanna grass with acacia trees behind',
@@ -944,6 +966,27 @@ export const SCENY = {
     'beside an open toy chest with a ball and building blocks inside',
     'beside an open wardrobe with three little dresses on hangers',
     'beside an open gift box with a big ribbon bow and tissue paper'
+  ],
+
+  // ── Grzybowe: pula własna `rosliny/grzyby` (2026-12-02) ─────────────────────
+  // Przyimkowa wersja `runo` (niżej): bez „growing/sprouting", bo w zestawie są też
+  // domek, koszyk i grzybek-postać. Dwie sceny na białym tle (6, 7). Bez ślimaka
+  // i innych zwierząt w tle — ślimak siedzi w jednym wariancie i tam ma zostać.
+  // Trawa i paproć są opisane kilkoma sztukami („a few", „two"), nie „gęstwiną":
+  // gęste runo wychodzi sztrychem, którego walidator nie widzi.
+  grzybowe: [
+    'among fallen leaves and round acorns',
+    'beside a mossy tree stump',
+    'between the roots of an old tree',
+    'beside two curled fern fronds',
+    'in a patch of grass with a few daisies',
+    'alone on a plain white background',
+    'on a plain white background with a few small leaves around it',
+    'under tall pine trees with pine cones on the ground',
+    'beside a small stream with round stones',
+    'in the rain with big raindrops and a puddle',
+    'on a little grassy hill under a smiling sun with round clouds',
+    'among blueberry bushes with round berries'
   ],
 
   runo: [
