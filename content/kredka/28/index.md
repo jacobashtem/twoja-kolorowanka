@@ -7,7 +7,7 @@ image: /kredka/28/kredka-28.svg
 pdf: /kredka/28/kredka-28.pdf
 alt: "Kolorowanka z kredka do pobrania"
 tags:
-- trudnosc-1
+- trudnosc-3
 - kredka
 - kredka
 ---

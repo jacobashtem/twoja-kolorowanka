@@ -1057,6 +1057,25 @@ export const SCENY = {
     'on a curved track through a meadow of big daisies'
   ],
 
+  // ── Flamingowe: pula własna `zwierzeta/flamingi` (2026-12-02) ───────────────
+  // Przyimkowa i tropikalna wersja `brzeg` (niżej): palmy, monstera, laguna, plaża.
+  // Dwie sceny na białym tle (6, 7); siódma niesie ananasa i arbuza, bo obecna galeria
+  // ma flamingi wśród wakacyjnych drobiazgów. Bez innych zwierząt w tle.
+  flamingowe: [
+    'in shallow water with round ripples and two palm trees behind',
+    'among big monstera leaves and hibiscus flowers',
+    'on a sandy beach with a seashell and a starfish',
+    'beside tall reeds and water lilies',
+    'in front of a big round sun low over the water',
+    'alone on a plain white background',
+    'on a plain white background with a pineapple, a slice of watermelon and a tropical leaf around it',
+    'on a small island with one palm tree',
+    'under round clouds and a rainbow',
+    'beside a lagoon with round stones',
+    'among tall grasses and cattails',
+    'with a big tropical flower in each corner'
+  ],
+
   brzeg: [
     'wading in shallow water among tall reeds',
     'standing on one leg on a sandbank',

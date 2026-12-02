@@ -7,7 +7,7 @@ image: /kredka/7/kredka-7.svg
 pdf: /kredka/7/kredka-7.pdf
 alt: "kredka do druku i pokolorowania"
 tags:
-- trudnosc-5
+- trudnosc-2
 - kredka
 - kredka
 ---

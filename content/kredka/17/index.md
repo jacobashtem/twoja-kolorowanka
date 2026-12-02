@@ -7,7 +7,7 @@ image: /kredka/17/kredka-17.svg
 pdf: /kredka/17/kredka-17.pdf
 alt: "Prosta kolorowanka kredka do kolorowania"
 tags:
-- trudnosc-1
+- trudnosc-2
 - kredka
 - kredka
 ---
