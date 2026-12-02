@@ -285,7 +285,38 @@ export const KATEGORIE = {
     sceny: SCENY.misiowe, grubosc: DLA_MALUCHA, format: 'pion'
   },
   'zwierzeta/niedzwiedzie':{ warianty: [], sceny: SCENY.las, grubosc: DLA_DZIECKA, format: 'pion' },
-  'zwierzeta/zajace':      { warianty: [], sceny: SCENY.las, grubosc: DLA_DZIECKA, format: 'pion' },
+  // ZAJĄCE (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 13 z 49). Uczciwie: obecna galeria to w większości bajkowe ZAJĄCZKI nie do
+  // odróżnienia od królików — stojące na tylnych łapach, z marchewką, na łące, jeden
+  // wielkanocny z pędzlem i jajkami. Kilka sztuk jest „przyrodniczych" (słupek, profil).
+  // FAQ: „skaczące po łące, chowające się w trawie, w bajkowych scenkach".
+  //
+  // SĄSIAD NR 1 to `zwierzeta/kroliczki` (87 liści, już nasze). Żeby zające nie były ich
+  // drugą kopią, oś wariantu to to, co zając ma, a królik nie: BARDZO DŁUGIE USZY,
+  // DŁUGIE TYLNE NOGI, smukłe ciało i RUCH — bieg, sus, słupek, „boks" dwóch zajęcy.
+  // Każdy wariant ma słowo `hare` i przynajmniej jedną z tych cech; nigdzie nie ma
+  // „fluffy", „round", „lop-eared", „bunny" (to słownik królika).
+  // Wielkanoc (11, 12) wchodzi świadomie: „zajączek" to po polsku przede wszystkim
+  // zajączek wielkanocny, a obecna galeria też go ma. Koszyk jest NA PLECACH, nie
+  // w łapkach — w łapkach trzyma go królik z wariantu 12 króliczków.
+  // Kuzyn nr 2 przy pozach pionowych: kangur. Odsiać w selekcji, jeśli wyjdzie.
+  'zwierzeta/zajace': {
+    warianty: [
+      'a hare with very long upright ears and long hind legs, sitting up tall on its haunches with its front paws hanging',
+      'a slim hare running at full stretch, its front legs reaching forward, its long hind legs kicking back and its long ears laid flat',
+      'two hares standing up on their long hind legs facing each other with their front paws raised, as if boxing',
+      'a small baby hare with big eyes and long ears crouching low in a hollow in the grass',
+      'a hare standing upright on its long hind legs, stretching up tall with one long ear bent at the tip',
+      'a hare with very long ears sitting and nibbling a carrot held in its front paws',
+      'a hare peeking out from behind a tuft of tall grass, only its head and very long ears showing',
+      'a friendly cartoon hare with very long ears and big long feet, standing on its hind legs and waving one paw',
+      'a mother hare with very long ears sitting with two small baby hares beside her',
+      'a hare walking on its long hind legs carrying a huge carrot over its shoulder',
+      'an Easter hare with very long ears holding a paintbrush beside a big egg decorated with big simple patterns',
+      'an Easter hare with very long ears walking on its hind legs with a wicker basket of eggs strapped on its back'
+    ],
+    sceny: SCENY.polne, grubosc: DLA_DZIECKA, format: 'pion'
+  },
   // Sowa przysiada, nie brodzi w trawie — pula ptasia pasuje lepiej niż leśna.
   // SOWY (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
   // miniatury 13 z 50). Tam dominuje pucołowata sówka na gałęzi, często z księżycem

@@ -67,6 +67,27 @@ export const SCENY = {
     'in a greenhouse with rows of seedling pots and a watering can'
   ],
 
+  // ── Polne: pula własna `zwierzeta/zajace` (2026-12-02) ──────────────────────
+  // `las` odpadł: sześć scen z czasownikami („sniffing", „curled up"), a u zajęcy poza
+  // siedzi w wariancie. `zagroda` to świat królika (klatka, herbatka, szklarnia) —
+  // zając jest dziki, więc tu są pola, miedze i skraj lasu. Wszystkie przyimkowe.
+  // Dwie sceny na białym tle (6, 7). Bez taczki (lekcja króliczków: taczka + długie
+  // uszy = zajączek wielkanocny z jajkami w KAŻDEJ sztuce) i bez innych zwierząt.
+  polne: [
+    'in a meadow with tall grass and a few poppies',
+    'in a field beside a row of round cabbages',
+    'at the edge of a forest with two pine trees and a few mushrooms',
+    'beside a tree stump with two ferns',
+    'on a grassy hill under a smiling sun with round clouds',
+    'alone on a plain white background',
+    'on a plain white background with a few small flowers and carrots around it',
+    'in the snow with bare bushes and big snowflakes',
+    'among clover leaves and dandelion puffs',
+    'beside a wooden fence with a carrot patch behind',
+    'in a wheat field with tall ears of grain',
+    'among tulips and daffodils'
+  ],
+
   // ── Chomicze: pula własna `zwierzeta/chomiki` (2026-12-02) ──────────────────
   // Trzy sceny na białym tle (1–3) — obecna galeria to głównie chomik na pustej kartce,
   // a kategoria jest dla malucha. Reszta to świat klatki (poidełko, drabinka, trociny,

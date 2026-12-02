@@ -7,7 +7,7 @@ image: /zwierzeta/zajace/18/zajace-18.svg
 pdf: /zwierzeta/zajace/18/zajace-18.pdf
 alt: "Pokoloruj zajace – darmowy szablon PDF"
 tags:
-- trudnosc-8
+- trudnosc-4
 - zwierzeta
 - zajace
 ---
