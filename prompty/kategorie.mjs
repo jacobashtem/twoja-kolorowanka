@@ -511,8 +511,37 @@ export const KATEGORIE = {
       }
     }
   },
-  // Flaming brodzi, nie pływa wśród koralowców — stąd `brzeg`, nie `woda`.
-  'zwierzeta/flamingi':  { warianty: [], sceny: SCENY.brzeg, grubosc: DEKORACYJNE, format: 'pion' },
+  // FLAMINGI (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
+  // miniatury 12 z 48). Tam są: flaming na jednej nodze w wodzie z palmami w tle (FAQ
+  // mówi to samo: „stojące w wodzie, odpoczywające na jednej nodze, w egzotycznym
+  // otoczeniu"), słodki bajkowy flaming z wielkim okiem, flaming wśród tropikalnych
+  // drobiazgów (ananas, monstera, kwiaty), flaming ze wzorem na skrzydle (dla starszych)
+  // i kilka arkuszy, gdzie flaming jest jednym z pięciu zwierzaków (tych nie odtwarzam).
+  //
+  // Flaming ma jedną sylwetkę, więc oś wariantu to POZA: jedna noga, rozłożone skrzydła,
+  // szyja w dół do wody, lot, sen z głową na grzbiecie, para z szyjami w serce, gniazdo.
+  // KOTWICA: `long S-curved neck` albo `bent beak` w każdym wariancie — bez tego flaming
+  // to bocian albo czapla (`zwierzeta/ptaki` ma bociana na jednej nodze).
+  // Dmuchane koło-flaming (12) to motyw wakacyjny, którego w galerii nie widziałam —
+  // dodany świadomie, bo „flaming" to dla dzieci także basenowa zabawka.
+  // `brzeg` odpadł: jego sceny mają czasowniki („wading", „standing on one leg").
+  'zwierzeta/flamingi': {
+    warianty: [
+      'a flamingo with a long S-curved neck and a thick bent beak, standing on one long thin leg with the other leg folded up',
+      'a baby flamingo chick with a round fluffy body, a short bent beak, big eyes and short legs',
+      'a flamingo with a long S-curved neck and a bent beak, standing with both wings spread wide open',
+      'a flamingo on long thin legs bending its long neck all the way down, its bent beak touching the water',
+      'two flamingos facing each other with their bent beaks touching, their long curved necks forming a heart shape',
+      'a sleeping flamingo standing on one leg with its long neck curled back and its head resting on its feathers',
+      'a mother flamingo with a long S-curved neck leaning down to a small fluffy chick standing beside her legs',
+      'a flamingo in flight with its wings spread, its long neck stretched forward and its long legs trailing straight behind',
+      'a friendly cartoon flamingo with a long S-curved neck wearing round sunglasses and a flower garland',
+      'a flamingo with a long curved neck and a bent beak sitting on a round mound nest with one egg beside it',
+      'a decorative flamingo with a long S-curved neck and big simple patterns of petals, scallops and dots on its wing and body',
+      'an inflatable flamingo swim ring with a round ring body, a tall curved neck and a bent beak'
+    ],
+    sceny: SCENY.flamingowe, grubosc: DEKORACYJNE, format: 'pion'
+  },
   'zwierzeta/pingwiny':  { warianty: [], sceny: SCENY.brzeg, grubosc: DLA_MALUCHA, format: 'pion' },
 
   // ══ WODNE ══════════════════════════════════════════════════════════════════

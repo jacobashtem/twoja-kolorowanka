@@ -7,7 +7,7 @@ image: /kredka/40/kredka-40.svg
 pdf: /kredka/40/kredka-40.pdf
 alt: "kredka kolorowanki dla dzieci"
 tags:
-- trudnosc-1
+- trudnosc-5
 - kredka
 - kredka
 ---

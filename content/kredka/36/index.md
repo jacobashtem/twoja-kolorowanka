@@ -7,7 +7,7 @@ image: /kredka/36/kredka-36.svg
 pdf: /kredka/36/kredka-36.pdf
 alt: "Pokoloruj kredka – darmowy szablon PDF"
 tags:
-- trudnosc-8
+- trudnosc-4
 - kredka
 - kredka
 ---

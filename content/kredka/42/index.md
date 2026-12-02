@@ -7,7 +7,7 @@ image: /kredka/42/kredka-42.svg
 pdf: /kredka/42/kredka-42.pdf
 alt: "Kolorowanki do druku kredka"
 tags:
-- trudnosc-1
+- trudnosc-6
 - kredka
 - kredka
 ---
