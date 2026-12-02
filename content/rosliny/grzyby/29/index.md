@@ -7,7 +7,7 @@ image: /rosliny/grzyby/29/grzyby-29.svg
 pdf: /rosliny/grzyby/29/grzyby-29.pdf
 alt: "Malowanka grzyby do druku A4"
 tags:
-- trudnosc-5
+- trudnosc-4
 - rosliny
 - grzyby
 ---

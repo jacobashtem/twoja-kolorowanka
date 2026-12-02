@@ -7,7 +7,7 @@ image: /rosliny/grzyby/3/grzyby-3.svg
 pdf: /rosliny/grzyby/3/grzyby-3.pdf
 alt: "grzyby kolorowanka dla dzieci"
 tags:
-- trudnosc-1
+- trudnosc-2
 - rosliny
 - grzyby
 ---

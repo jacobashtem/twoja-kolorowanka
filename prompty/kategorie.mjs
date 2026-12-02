@@ -1913,7 +1913,37 @@ export const KATEGORIE = {
   // Dom to budynek — stoi w krajobrazie, nie rośnie w doniczce.
   'dom':                       { warianty: [], sceny: SCENY.krajobraz,grubosc: DLA_DZIECKA, format: 'poziom' },
   'telefon':                   { warianty: [], sceny: SCENY.przedmiot,grubosc: DLA_DZIECKA, format: 'pion' },
-  'kredka':                    { warianty: [], sceny: SCENY.przedmiot,grubosc: DLA_MALUCHA, format: 'pion' },
+  // KREDKA (Delfina, 2026-12-02) — warianty wzorowane na obecnych liściach ze stocka
+  // (obejrzane miniatury 13 z 49). Tam są: pojedyncza kredka świecowa w papierku,
+  // pojedynczy ołówek/kredka ołówkowa, kredka albo ołówek z buzią, rząd pięciu kredek,
+  // kubek z kredkami, trzy kredki z kwiatami i kilka zestawów przyborów (długopis,
+  // pisak). Prawie wszystko na białej kartce. FAQ obiecuje „pojedyncze kredki, pudełka
+  // z kredkami, ołówki oraz inne przybory plastyczne".
+  //
+  // Kredka to walec ze stożkiem, więc oś wariantu to RODZAJ (świecowa w papierku /
+  // ołówkowa z zatemperowanym drewnem) i UKŁAD: jedna, rząd, wachlarz, kubek, pudełko,
+  // piórnik. Kuzyni: ołówek (tu mile widziany — strona go obiecuje), długopis i pisak
+  // (nie ma ich; obecne liście 37 i 45 to długopisy w kategorii o kredkach), szminka
+  // (stąd `wax crayon`/`coloured pencil`, nigdy samo „stick").
+  // BEZ NAPISÓW: papierek kredki ma „blank oval", bo etykieta kusi model do liter
+  // (obecny liść 5 ma napis „crayon"). Kartka w wariancie 12 ma narysowane serce.
+  'kredka': {
+    warianty: [
+      'one big wax crayon with a paper wrapper, a blank oval on its side and a rounded cone tip',
+      'one big coloured pencil with a sharpened wooden tip with a zigzag edge and a flat end',
+      'a smiling wax crayon character with big eyes, little arms and legs, waving one hand',
+      'a row of five wax crayons standing side by side, each with a paper wrapper and a cone tip',
+      'a round cup full of coloured pencils and wax crayons of different heights',
+      'an open box of wax crayons with its lid flap folded back and eight crayon tips sticking out in a row',
+      'three coloured pencils crossed over each other like a fan',
+      'a wax crayon drawing a long curly line that ends in a big star',
+      'a short stubby coloured pencil beside a pencil sharpener with curly shavings',
+      'a half-open pencil case with a zip, with coloured pencils and a wax crayon sticking out',
+      'a wax crayon, a coloured pencil and a paintbrush tied together with a ribbon bow',
+      'a smiling coloured pencil character with big eyes and little arms, holding a sheet of paper with a heart drawn on it'
+    ],
+    sceny: SCENY.kredkowe, grubosc: DLA_MALUCHA, format: 'pion'
+  },
   // LALKI (2026-12-02) — warianty wzorowane na obecnych liściach ze stocka (obejrzane
   // miniatury 20 z 50). Tam jest prawie wyłącznie JEDNA lalka, stojąca przodem, na białej
   // kartce; rodziny: szmacianka z dłońmi-rękawiczkami, pucołowata lalka-bobas, lalka
