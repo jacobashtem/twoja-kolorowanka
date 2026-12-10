@@ -64,6 +64,42 @@ const last = p => p.split('/').pop()
 const childrenCategories = computed(() =>
   !isLeaf.value ? siblings.value.filter(i => !/^[0-9]+$/.test(last(i._path))) : [])
 
+/* --- Linkowanie wewnętrzne: „Zobacz też" na stronach kategorii --- */
+// Kategorie linkowały dotąd tylko w górę (okruszki) i w dół (liście) — nigdy do siebie
+// nawzajem. Sąsiad z tego samego poziomu (np. /zwierzeta/koty/ → /zwierzeta/pieski/) to
+// najtańszy sposób, żeby rozprowadzić po serwisie to, co domena już ma.
+//
+// Wybór jest rotacyjny, nie „pierwsze N": bierzemy N kolejnych sąsiadów ZA bieżącą
+// kategorią (alfabetycznie, z zawinięciem). Dzięki temu każda kategoria dostaje tyle samo
+// linków przychodzących. „Pierwsze N" dawałoby wszystkie linki tym na początku alfabetu.
+// Kolejność jest deterministyczna, więc SSR i klient renderują to samo.
+const ILE_SASIADOW = 8
+const parentPath = '/' + slug.slice(0, -1).join('/')
+const { data: sasiedziRaw } = await useAsyncData(`sasiedzi:${currentPath}`, () => {
+  if (isLeaf.value || !slug.length) return []
+  const prefix = parentPath === '/' ? '' : parentPath
+  return queryContent()
+    .where({ _path: { $regex: `^${prefix}/[^/]+$` } })
+    .only(['_path', 'categoryName', 'heroImg1', 'alt', 'title'])
+    .find()
+})
+const sasiednieKategorie = computed(() => {
+  const wszystkie = (sasiedziRaw.value || [])
+    // liście (numer), duplikat /myszki/ (ma 301) i sama bieżąca strona odpadają
+    .filter(i => !/^[0-9]+$/.test(last(i._path)) && i._path !== '/myszki')
+    .sort((a, b) => a._path.localeCompare(b._path))
+  const ja = wszystkie.findIndex(i => i._path === currentPath)
+  const reszta = ja < 0
+    ? wszystkie
+    : [...wszystkie.slice(ja + 1), ...wszystkie.slice(0, ja)]
+  return reszta.slice(0, ILE_SASIADOW).map(i => ({
+    src: fixImageUrl(i.heroImg1) || '/dinosaur.webp',
+    alt: i.alt || i.title || '',
+    title: i.categoryName || formatBreadcrumbName(last(i._path)),
+    url: i._path,
+  }))
+})
+
 const variantsDirect = computed(() =>
   siblings.value.filter(i => /^[0-9]+$/.test(last(i._path))).sort(byTrudnosc))
 
@@ -408,6 +444,10 @@ useHead(() => {
   <VariantsGallery :items="galleryVariants.slice(i * KAFLI_NA_SEKCJE, (i + 1) * KAFLI_NA_SEKCJE)" />
 </template>
         <VariantsGallery :items="visibleGalleryVariants" class="mt-6"/>
+        <template v-if="sasiednieKategorie.length">
+          <Heading text="Zobacz też inne kolorowanki" as="h2" backgroundColor="bg-sec-500" fontSize="text-3xl" />
+          <CategoryGallery class="mb-12" :items="sasiednieKategorie" />
+        </template>
       </UContainer>
     </template>
 
