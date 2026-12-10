@@ -20,7 +20,7 @@ const props = defineProps({
         :src="item.src"
         :alt="item.alt"
         :title="item.title"
-        :url="item.url"
+        :url="withTrailingSlash(item.url)"
       />
     </template>
     <template v-else>
@@ -30,7 +30,7 @@ const props = defineProps({
       :src="item.heroImg1"
       :alt="item.alt"
       :title="item.categoryName"
-      :url="item._path"
+      :url="withTrailingSlash(item._path)"
     />
     </template>
   </div>

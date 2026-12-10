@@ -84,14 +84,14 @@ function goToResult(idx) {
   if (activeResultIndex.value >= 0 && filteredResults.value.length) {
     // Wybrano konkretną sugestię (nawigowano strzałkami)
     const item = filteredResults.value[idx ?? activeResultIndex.value]
-    router.push('/' + item.slug)
+    router.push(withTrailingSlash('/' + item.slug))
     searchQuery.value = ''
     showResults.value = false
     activeResultIndex.value = -1
     emit('result-selected')
   } else if (searchQuery.value.trim()) {
     // Nie podświetlono wyniku, po prostu szukaj
-    router.push({ path: '/search', query: { q: searchQuery.value.trim() } })
+    router.push({ path: '/search/', query: { q: searchQuery.value.trim() } })
     searchQuery.value = ''
     showResults.value = false
     activeResultIndex.value = -1

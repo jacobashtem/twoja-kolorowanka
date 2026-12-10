@@ -1,3 +1,14 @@
+<script setup>
+useHead({
+  title: 'Regulamin serwisu | Twoja Kolorowanka',
+  link: [{ rel: 'canonical', href: 'https://twoja-kolorowanka.pl/regulamin/' }],
+  meta: [
+    { name: 'description', content: 'Regulamin korzystania z serwisu Twoja Kolorowanka (twoja-kolorowanka.pl), zasady pobierania kolorowanek PDF, newslettera oraz ochrony praw autorskich.' },
+    { name: 'robots', content: 'index, follow' },
+  ],
+})
+</script>
+
 <template>
   <div>
     <section class="bg-sec-500 h-64">

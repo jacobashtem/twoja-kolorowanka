@@ -37,13 +37,13 @@ import Fuse from 'fuse.js'
 import VariantsGallery from '~/components/VariantsGallery.vue' // upewnij się że importujesz!
 
 useHead(() => {
-  const canonical = 'https://twoja-kolorowanka.pl/search'
+  const canonical = 'https://twoja-kolorowanka.pl/search/'
   return {
     title: 'Szukaj kolorowanek do druku PDF – znajdź malowanki dla dzieci',
     link: [{ rel: 'canonical', href: canonical }],
     meta: [
       { name: 'description', content: 'Wyszukiwarka kolorowanek PDF do druku. Wpisz dowolne hasło, np. zwierzęta, pojazdy, bajki i pobierz za darmo kolorowanki bez logowania. Ponad 1000 darmowych malowanek dla dzieci!' },
-      { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
+      { name: 'robots', content: 'noindex, follow' },
       { name: 'keywords', content: 'wyszukiwarka kolorowanek, kolorowanki do druku, darmowe kolorowanki PDF, bajki, zwierzęta, malowanki dla dzieci' },
       { property: 'og:type', content: 'website' },
       { property: 'og:title', content: 'Szukaj kolorowanek do druku PDF – znajdź malowanki dla dzieci' },
@@ -66,7 +66,7 @@ useHead(() => {
               "inLanguage": "pl-PL",
               "potentialAction": {
                 "@type": "SearchAction",
-                "target": "https://twoja-kolorowanka.pl/search?q={search_term_string}",
+                "target": "https://twoja-kolorowanka.pl/search/?q={search_term_string}",
                 "query-input": "required name=search_term_string"
               },
               "publisher": {
@@ -178,7 +178,7 @@ function submit(e) {
 const mappedResults = computed(() =>
   visibleResults.value.map(item => ({
     img: item.image,
-    url: item._path,
+    url: withTrailingSlash(item._path),
     title: item.title,
     alt: item.alt || item.title
   }))

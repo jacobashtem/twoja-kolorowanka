@@ -1,5 +1,5 @@
 <template>
-  <NuxtLink :to="item.url" class="aspect-square relative overflow-hidden rounded-xl shadow-xl group w-full" :class="bgClass">
+  <NuxtLink :to="withTrailingSlash(item.url)" class="aspect-square relative overflow-hidden rounded-xl shadow-xl group w-full" :class="bgClass">
     <svg
       class="absolute bottom-0 left-0 mb-8 scale-150 group-hover:scale-[1.65] transition-transform"
       viewBox="0 0 375 283"
@@ -13,6 +13,8 @@
     <div class="relative w-full h-full flex items-center justify-center group-hover:scale-105 transition-transform p-3">
       <img
         loading="lazy"
+        width="400"
+        height="400"
         class="max-w-full object-contain rounded-3xl bg-white min-w-64 min-h-64 max-h-64"
         :src="displaySrc"
         :srcset="displaySrcset"

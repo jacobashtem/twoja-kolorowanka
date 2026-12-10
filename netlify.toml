@@ -105,10 +105,13 @@
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"
 
+# Pliki PDF kolorowanek nie powinny być indeksowane bezpośrednio w Google Search —
+# ruch organiczny ma trafiać na strony kategorii (z miniaturami, kontekstem i nawigacją).
 [[headers]]
   for = "/*.pdf"
   [headers.values]
     Cache-Control = "public, max-age=3600, must-revalidate"
+    X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
   for = "/*.webp"

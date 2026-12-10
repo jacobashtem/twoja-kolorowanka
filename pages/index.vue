@@ -10,6 +10,9 @@ useHead(() => {
 
   return {
     title,
+    htmlAttrs: {
+      lang: 'pl'
+    },
     link: [{ rel: 'canonical', href: canonical }],
     meta: [
       { name: 'description', content: description },
@@ -44,7 +47,7 @@ useHead(() => {
           },
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://twoja-kolorowanka.pl/search?q={search_term_string}",
+            "target": "https://twoja-kolorowanka.pl/search/?q={search_term_string}",
             "query-input": "required name=search_term_string"
           }
         },
@@ -59,7 +62,7 @@ useHead(() => {
             "@id": "https://twoja-kolorowanka.pl/#primaryimage"
           },
           "datePublished": "2024-01-01",
-          "dateModified": "2025-07-06",
+          "dateModified": "2026-12-10",
           "inLanguage": "pl-PL"
         },
         {
@@ -139,176 +142,176 @@ const seoBlocks = [{"heading": "Kolorowanki do druku PDF – świat kreatywnośc
 const galleryItems = ref([
   {
     src: '/fantasy/jednorozce/26/jednorozce-26.svg',
-    alt: "kolorowanki dla dziewcyznek do druku pdf",
+    alt: "kolorowanki dla dziewczynek do druku pdf",
     title: "Dla dziewczynek",
     url: "/dla-dziewczynek/"
   },
     {
     src: '/pojazdy/kombajny/15/kombajny-15.svg',
-    alt: "kolorowanki dla chlopców do druku pdf",
-    title: "Dla chlopcow",
+    alt: "kolorowanki dla chłopców do druku pdf",
+    title: "Dla chłopców",
     url: "/dla-chlopcow/"
   },
   {
     src: '/koty/1/koty-1.svg',
     alt: "kolorowanki Koty do druku pdf",
     title: "Koty",
-    url: "/zwierzeta/koty"
+    url: "/zwierzeta/koty/"
   },
     {
     src: '/koniki/1/koniki-1.svg',
-    alt: "kolorowanki Koniki do druku pdf ",
+    alt: "kolorowanki Koniki do druku pdf",
     title: "Koniki",
-    url: "/zwierzeta/koniki"
+    url: "/zwierzeta/koniki/"
   },
     {
     src: '/fantasy/jednorozce/26/jednorozce-26.svg',
-    alt: "fantasy do druku pdf",
-    title: "fantasy",
+    alt: "kolorowanki fantasy do druku pdf",
+    title: "Fantasy",
     url: "/fantasy/"
   },
   {
     src: '/fantasy/jednorozce/16/jednorozce-16.svg',
-    alt: "jednorożce do druku pdf",
-    title: "jednorożce",
-    url: "/fantasy/jednorozce"
+    alt: "kolorowanki jednorożce do druku pdf",
+    title: "Jednorożce",
+    url: "/fantasy/jednorozce/"
   },
     {
     src: '/kroliczki/1/kroliczki-1.svg',
-    alt: "kolorowanki kroliczki do druku",
-    title: "Kroliczki",
-    url: "/zwierzeta/kroliczki"
+    alt: "kolorowanki króliczki do druku",
+    title: "Króliczki",
+    url: "/zwierzeta/kroliczki/"
   },
   {
     src: '/pieski/26/pieski-26.svg',
     alt: "kolorowanki Pieski do druku",
     title: "Pieski",
-    url: "/zwierzeta/pieski"
+    url: "/zwierzeta/pieski/"
   },
     {
     src: '/fantasy/wrozki/20/wrozki-20.svg',
     alt: "kolorowanki wróżki do druku",
     title: "Wróżki",
-    url: "/fantasy/wrozki"
+    url: "/fantasy/wrozki/"
   },
       {
     src: '/fantasy/smoki/20/smoki-20.svg',
     alt: "kolorowanki smoki do druku",
-    title: "smoki",
-    url: "/fantasy/smoki"
+    title: "Smoki",
+    url: "/fantasy/smoki/"
   },
      {
     src: '/zwierzeta/motyle/20/motyle-20.svg',
     alt: "kolorowanki motyle do druku",
-    title: "motyle",
-    url: "/zwierzeta/motyle"
+    title: "Motyle",
+    url: "/zwierzeta/motyle/"
   },
        {
     src: '/pojazdy/samochody/26/samochody-26.svg',
-    alt: "kolorowanki samochody do druku",
-    title: "pojazdy",
+    alt: "kolorowanki pojazdy do druku",
+    title: "Pojazdy",
     url: "/pojazdy/"
   },
      {
     src: '/pojazdy/samochody/1/samochody-1.svg',
     alt: "kolorowanki samochody do druku",
-    title: "samochody",
-    url: "/pojazdy/samochody"
+    title: "Samochody",
+    url: "/pojazdy/samochody/"
   },
      {
     src: '/pojazdy/traktory/12/traktory-12.svg',
     alt: "kolorowanki traktory do druku",
-    title: "traktory",
-    url: "/pojazdy/traktory"
+    title: "Traktory",
+    url: "/pojazdy/traktory/"
   },
      {
     src: '/pojazdy/pociagi/10/pociagi-10.svg',
     alt: "kolorowanki pociągi do druku",
-    title: "pociągi",
-    url: "/pojazdy/pociagi"
+    title: "Pociągi",
+    url: "/pojazdy/pociagi/"
   },
     {
     src: '/pojazdy/kombajny/10/kombajny-10.svg',
     alt: "kolorowanki kombajny do druku",
-    title: "kombajny",
-    url: "/pojazdy/kombajny"
+    title: "Kombajny",
+    url: "/pojazdy/kombajny/"
   },
       {
     src: '/pojazdy/koparki/10/koparki-10.svg',
     alt: "kolorowanki koparki do druku",
-    title: "koparki",
-    url: "/pojazdy/koparki"
+    title: "Koparki",
+    url: "/pojazdy/koparki/"
   },
   {
     src: '/pojazdy/samoloty/10/samoloty-10.svg',
     alt: "kolorowanki samoloty do druku",
-    title: "samoloty",
-    url: "/pojazdy/samoloty"
+    title: "Samoloty",
+    url: "/pojazdy/samoloty/"
   },
   {
     src: '/zwierzeta/dinozaury/1/dinozaury-1.svg',
     alt: "kolorowanki dinozaury do druku",
-    title: "dinozaury",
-    url: "/zwierzeta/dinozaury"
+    title: "Dinozaury",
+    url: "/zwierzeta/dinozaury/"
   },  {
     src: '/zwierzeta/t-rex/1/t-rex-1.svg',
     alt: "kolorowanki t-rex do druku",
-    title: "t-rex",
-    url: "/zwierzeta/t-rex"
+    title: "T-Rex",
+    url: "/zwierzeta/t-rex/"
   },
    {
     src: '/rosliny/kwiat/1/kwiat-1.svg',
-    alt: "kolorowanki rosliny do druku",
-    title: "rośliny",
-    url: "/rosliny"
+    alt: "kolorowanki rośliny do druku",
+    title: "Rośliny",
+    url: "/rosliny/"
   },
      {
     src: '/rosliny/kwiat/4/kwiat-4.svg',
     alt: "kolorowanki kwiat do druku",
-    title: "kwiat",
-    url: "/rosliny/kwiat"
+    title: "Kwiaty",
+    url: "/rosliny/kwiat/"
   },
   {
   src: '/fantasy/syrenki/1/syrenki-1.svg',
   alt: 'kolorowanki syrenki do druku',
   title: 'Syrenki',
-  url: '/fantasy/syrenki'
+  url: '/fantasy/syrenki/'
 },
 {
   src: '/zwierzeta/mis/1/mis-1.svg',
   alt: 'kolorowanki misie do druku',
   title: 'Misie',
-  url: '/zwierzeta/mis'
+  url: '/zwierzeta/mis/'
 },
 {
   src: '/zwierzeta/ryby/1/ryby-1.svg',
   alt: 'kolorowanki ryby do druku',
   title: 'Ryby',
-  url: '/zwierzeta/ryby'
+  url: '/zwierzeta/ryby/'
 },
 {
   src: '/zwierzeta/ptaki/1/ptaki-1.svg',
   alt: 'kolorowanki ptaki do druku',
   title: 'Ptaki',
-  url: '/zwierzeta/ptaki'
+  url: '/zwierzeta/ptaki/'
 },
 {
   src: '/dla-doroslych/mandala/1/mandala-1.svg',
   alt: 'kolorowanki mandala do druku',
   title: 'Mandale',
-  url: '/dla-doroslych/mandala'
+  url: '/dla-doroslych/mandala/'
 },
 {
   src: '/dla-doroslych/antystresowe/1/antystresowe-1.svg',
   alt: 'kolorowanki antystresowe do druku',
   title: 'Antystresowe',
-  url: '/dla-doroslych/antystresowe'
+  url: '/dla-doroslych/antystresowe/'
 },
 {
   src: '/zwierzeta/pingwiny/1/pingwiny-1.svg',
   alt: 'kolorowanki pingwiny do druku',
   title: 'Pingwiny',
-  url: '/zwierzeta/pingwiny'
+  url: '/zwierzeta/pingwiny/'
 },
 {
   src: '/zwierzeta/wilki/1/wilki-1.svg',
@@ -320,23 +323,23 @@ const galleryItems = ref([
   src: '/zwierzeta/lisy/11/lisy-11.svg',
   alt: 'kolorowanki lisy do druku',
   title: 'Lisy',
-  url: '/zwierzeta/lisy'
+  url: '/zwierzeta/lisy/'
 },
 {
   src: '/zwierzeta/rekiny/1/rekiny-1.svg',
   alt: 'kolorowanki rekiny do druku',
   title: 'Rekiny',
-  url: '/zwierzeta/rekiny'
+  url: '/zwierzeta/rekiny/'
 },
 {
   src: '/zwierzeta/biedronki/1/biedronki-1.svg',
   alt: 'kolorowanki biedronki do druku',
   title: 'Biedronki',
-  url: '/zwierzeta/biedronki'
+  url: '/zwierzeta/biedronki/'
 },
 {
   src: '/zwierzeta/pszczoly/1/pszczoly-1.svg',
-  alt: 'kolorowanki pszczoly do druku',
+  alt: 'kolorowanki pszczoły do druku',
   title: 'Pszczoły',
   url: '/zwierzeta/pszczoly/'
 },
@@ -377,40 +380,6 @@ const galleryItems = ref([
   url: '/pory-roku/zima/'
 },
 ])
-useHead(() => {
-  const canonical = 'https://twoja-kolorowanka.pl'
-  const image = `https://twoja-kolorowanka.pl/logo-1.webp`
-
-  return {
-    title: 'Kolorowanki dla dzieci do druku | Darmowe malowanki online',
-    htmlAttrs: {
-      lang: 'pl'
-    },
-    link: [
-      { rel: 'canonical', href: canonical }
-    ],
-    meta: [
-      { name: 'description', content: 'Darmowe kolorowanki do druku dla dzieci. Setki wzorów gotowych do pobrania!' },
-      { name: 'keywords', content: 'kolorowanki, malowanki, dla dzieci, do druku, bajki, gry, darmowe kolorowanki' },
-      { name: 'robots', content:  'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
-
-      // Open Graph
-      { property: 'og:type', content: 'website' },
-      { property: 'og:title', content: 'Kolorowanki dla dzieci do druku | Darmowe malowanki online' },
-      { property: 'og:description', content: 'Darmowe kolorowanki do druku z bajek, gier i filmów. Wydrukuj i baw się kolorowaniem!' },
-      { property: 'og:url', content: canonical },
-      { property: 'og:image', content: image },
-      { property: 'og:site_name', content: 'twoja-kolorowanka.pl' },
-      { property: 'og:locale', content: 'pl_PL' },
-
-      // Twitter Card
-      { name: 'twitter:card', content: 'summary_large_image' },
-      { name: 'twitter:title', content: 'Kolorowanki do druku za darmo | twoja-kolorowanka.pl' },
-      { name: 'twitter:description', content: 'Setki kolorowanek gotowych do druku. Dla dzieci i całej rodziny. Pobierz za darmo!' },
-      { name: 'twitter:image', content: image }
-    ]
-  }
-})
 
 
 
@@ -470,17 +439,9 @@ const galleryVariantsList = computed(() => [
           class="text-base sm:text-xl font-light sm:text-center mx-auto px-4 lg:px-8 mb-6"
         ></div>
 
-         <CategoryGallery  :items="galleryVariantsList[i]" />
+         <CategoryGallery v-if="galleryVariantsList[i]?.length" :items="galleryVariantsList[i]" />
       </div>
     </UContainer>
-<UContainer class="mb-12">
-       <div class="mt-4 mb-12">
-            <CategoryGallery  :items="galleryVariantsList[7]" />
-         </div>
-          <div class="mt-4 mb-12">
-            <CategoryGallery  :items="galleryVariantsList[8]" />
-         </div>
-  </UContainer> 
     <!-- Newsletter -->
     <NewsletterSection />
 
