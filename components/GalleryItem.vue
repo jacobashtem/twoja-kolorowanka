@@ -35,7 +35,7 @@ const onImgError = () => {
 
 <template>
   <NuxtLink
-    :to="url"
+    :to="withTrailingSlash(url)"
     class="relative block rounded-lg overflow-hidden group"
   >
     <img

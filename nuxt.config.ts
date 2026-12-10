@@ -29,7 +29,9 @@ export default defineNuxtConfig({
   content: { documentDriven: false },
   site: { url: 'https://twoja-kolorowanka.pl', name: 'twoja-kolorowanka.pl', trailingSlash: true },
   // Sitemapa = jednostka SEO: huby, kategorie, przekroje i blog. Wykluczenia po kolei:
-  //   /\d+\/?$/  liscie — maja canonical na kategorie, wiec do sitemapy nie naleza
+  //   /\d+\/?$/  liscie — maja `noindex, follow` (pages/[...slug].vue), wiec do sitemapy
+  //              nie naleza. Wczesniej mialy canonical na kategorie, ale Google go
+  //              ignorowal i trzymal w indeksie ~4,2 tys. lisci.
   //   /koloruj/  edytor — i tak noindex przez naglowek w netlify.toml
   //   /search/   wyniki wyszukiwania wewnetrznego. Google wprost odradza indeksowanie
   //              takich stron i konsekwentnie raportowal ja jako "adres nieznany".

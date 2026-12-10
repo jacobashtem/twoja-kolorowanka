@@ -1,3 +1,14 @@
+<script setup>
+useHead({
+  title: 'Obowiązek informacyjny RODO | Twoja Kolorowanka',
+  link: [{ rel: 'canonical', href: 'https://twoja-kolorowanka.pl/obowiazek-informacyjny/' }],
+  meta: [
+    { name: 'description', content: 'Obowiązek informacyjny RODO serwisu Twoja Kolorowanka — administrator danych, cele i podstawy przetwarzania oraz prawa użytkowników.' },
+    { name: 'robots', content: 'index, follow' },
+  ],
+})
+</script>
+
 <template>
   <div>
     <section class="bg-sec-500 h-64">
@@ -18,7 +29,7 @@
     <article class="mx-auto container max-w-6xl mt-10">
         <p class="text-lg">Poniższa informacja stanowi zwięzły, zrozumiały i przejrzysty skrót informacji zamieszczonych
             w
-            <a class="text-sunsetOrange-500" href="https://twoja-kolorowanka.pl/polityka-prywatnosci">Polityce Prywatności</a> odnośnie
+            <a class="text-sunsetOrange-500" href="https://twoja-kolorowanka.pl/polityka-prywatnosci/">Polityce Prywatności</a> odnośnie
             Administratora danych, celu i sposobu przetwarzania danych osobowych oraz Twoich praw w związku z tym
             przetwarzaniem, w formie wymaganej do spełnienia obowiązku informacyjnego RODO. Szczegóły dotyczące sposobu
             przetwarzania i podmiotów uczestniczących w tym procesie dostępne są we wskazanej polityce.
@@ -53,7 +64,7 @@
         </p>
 
         <p class="text-lg">Szczegółowy zakres przetwarzanych danych dostępny jest w
-            <a class="text-sunsetOrange-500" href="https://twoja-kolorowanka.pl/polityka-prywatnosci">Polityce Prywatności</a>.
+            <a class="text-sunsetOrange-500" href="https://twoja-kolorowanka.pl/polityka-prywatnosci/">Polityce Prywatności</a>.
         </p>
         <h2 class="text-4xl py-4"><span>Jakie są cele przetwarzania przez nas danych?</span></h2>
         <p class="text-lg">Dane osobowe dobrowolnie podane przez Użytkowników są przetwarzane w jednym z następujących

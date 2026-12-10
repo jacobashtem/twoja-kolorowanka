@@ -37,9 +37,7 @@
   })
   const showAllFaqs = ref(false);
   
-  const visibleFaqs = computed(() => {
-    return showAllFaqs.value ? props.faqs : props.faqs.slice(0, 6);
-  });
+  const visibleFaqs = computed(() => props.faqs);
   
   const toggleFaqs = () => {
     showAllFaqs.value = !showAllFaqs.value;

@@ -1,3 +1,14 @@
+<script setup>
+useHead({
+  title: 'Prawa autorskie | Twoja Kolorowanka',
+  link: [{ rel: 'canonical', href: 'https://twoja-kolorowanka.pl/prawa-autorskie/' }],
+  meta: [
+    { name: 'description', content: 'Informacje o prawach autorskich, własności intelektualnej oraz zasadach korzystania z kolorowanek udostępnianych na twoja-kolorowanka.pl.' },
+    { name: 'robots', content: 'index, follow' },
+  ],
+})
+</script>
+
 <template>
   <div>
     <section class="bg-sec-500 h-64">
@@ -17,7 +28,7 @@
     </section>
     <article class="mx-auto container max-w-6xl mt-10">
         <section class="prose max-w-6xl mx-auto px-4 py-8">
-  <h1 class="text-4xl font-bold mb-6">Prawa autorskie</h1>
+  <h2 class="text-4xl font-bold mb-6">Prawa autorskie</h2>
 
   <p>
     Serwis <strong>twoja-kolorowanka.pl</strong> powstał z pasji do wspierania edukacji, kreatywności i rozwoju dzieci. Naszą misją jest udostępnianie darmowych materiałów do druku, które pomagają rodzicom, nauczycielom i opiekunom w dostarczaniu wartościowej rozrywki oraz wspieraniu nauki poprzez zabawę.
@@ -66,7 +77,7 @@
   </p>
 </section>
 <section class="prose max-w-6xl mx-auto px-4 py-8">
-  <h1 class="text-4xl font-bold mb-6">Copyright and Intellectual Property</h1>
+  <h2 class="text-4xl font-bold mb-6">Copyright and Intellectual Property</h2>
 
   <p>
     The website <strong>twoja-kolorowanka.pl</strong> was created out of a passion for supporting education, creativity, and children's development. Our mission is to provide free printable materials that help parents, teachers, and caregivers offer valuable entertainment and support learning through play.

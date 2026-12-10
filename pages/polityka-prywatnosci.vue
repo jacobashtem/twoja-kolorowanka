@@ -1,3 +1,14 @@
+<script setup>
+useHead({
+  title: 'Polityka prywatności | Twoja Kolorowanka',
+  link: [{ rel: 'canonical', href: 'https://twoja-kolorowanka.pl/polityka-prywatnosci/' }],
+  meta: [
+    { name: 'description', content: 'Polityka prywatności serwisu Twoja Kolorowanka — zasady przetwarzania danych osobowych, plików cookies oraz bezpieczeństwa użytkowników.' },
+    { name: 'robots', content: 'index, follow' },
+  ],
+})
+</script>
+
 <template>
   <div>
     <section class="bg-sec-500 h-64">
@@ -24,7 +35,7 @@
         </p>
 
         <p class="text-lg">Poniższa Polityka Prywatności jest integralną częścią 
-            <NuxtLink class="text-sunsetOrange-500" to="regulamin">
+            <NuxtLink class="text-sunsetOrange-500" to="/regulamin/">
             <span class="text-lg">Regulaminu Serwisu</span>
             </NuxtLink>
         , który określa zasady, prawa i obowiązki Użytkowników korzystających z Serwisu.</p>

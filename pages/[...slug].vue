@@ -219,24 +219,44 @@ const openPreviewModal = () => { if (doc.value?.image) showPreviewModal.value = 
 
 useHead(() => {
   const seoObj = doc.value
-  const canonical = `https://twoja-kolorowanka.pl${seoObj?.canonical || currentPath}`;
+  const selfPath = withTrailingSlash(currentPath)
+
+  // Liście (4291 podstron wariantów) wykluczamy z indeksu przez `noindex, follow` i dajemy im
+  // self-canonical: Google ostrzega przed łączeniem `noindex` z kanonicznym na inny URL,
+  // a sam cross-canonical na kategorię był ignorowany jako wskazówka (indeksowało ~4,22 tys. stron).
+  // Kategorie, huby i przekroje respektują ewentualne `robots` z frontmattera (domyślnie `index, follow`).
+  const isNoindex = isLeaf.value || /noindex/i.test(seoObj?.robots || '')
+  const robotsContent = isNoindex
+    ? 'noindex, follow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+
+  const canonicalPath = isLeaf.value
+    ? selfPath
+    : withTrailingSlash(seoObj?.canonical || selfPath)
+  const canonical = `https://twoja-kolorowanka.pl${canonicalPath}`
+
+  const rawPrimaryImg = fixImageUrl(seoObj?.image || seoObj?.heroImg1) || '/logo-1.webp'
+  const viewPrimaryImg = svgPreview(rawPrimaryImg, 'view')
+  const fullPrimaryImg = `https://twoja-kolorowanka.pl${viewPrimaryImg}`
+  const pageUrl = `https://twoja-kolorowanka.pl${selfPath}`
+
   return {
     title: seoObj?.title,
     link: [ { rel: 'canonical', href: canonical } ],
     meta: [
       { name: 'description', content: seoObj?.description },
-      { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
+      { name: 'robots', content: robotsContent },
       { name: 'keywords',    content: seoObj?.keywords },
       { property: 'og:type',        content: 'website' },
       { property: 'og:title',       content: seoObj?.title },
       { property: 'og:description', content: seoObj?.description },
       { property: 'og:url',         content: canonical },
       // svgPreview: crawlery social (FB/Twitter) nie renderują SVG — podajemy raster WebP
-      { property: 'og:image',       content: `https://twoja-kolorowanka.pl${svgPreview(fixImageUrl(seoObj?.image), 'view')}` },
+      { property: 'og:image',       content: fullPrimaryImg },
       { name: 'twitter:card',        content: 'summary_large_image' },
       { name: 'twitter:title',       content: seoObj?.title },
       { name: 'twitter:description', content: seoObj?.description },
-      { name: 'twitter:image',       content: `https://twoja-kolorowanka.pl${svgPreview(fixImageUrl(seoObj?.image), 'view')}` },
+      { name: 'twitter:image',       content: fullPrimaryImg },
     ],
     script: [
     {
@@ -252,35 +272,38 @@ useHead(() => {
         "inLanguage": "pl-PL",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://twoja-kolorowanka.pl/search?q={search_term_string}",
+          "target": "https://twoja-kolorowanka.pl/search/?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
       {
-        "@type": ["WebPage", "CollectionPage"],
-        "@id": `https://twoja-kolorowanka.pl${currentPath}/#webpage`,
-        "url": `https://twoja-kolorowanka.pl${currentPath}/`,
+        "@type": isLeaf.value ? "WebPage" : ["WebPage", "CollectionPage"],
+        "@id": `${pageUrl}#webpage`,
+        "url": pageUrl,
         "description": doc.value?.description || 'twoja-kolorowanka.pl',
         "name": doc.value?.title || fullTitle.value,
         "isPartOf": { "@id": "https://twoja-kolorowanka.pl/#website" },
         "headline": doc.value?.title || fullTitle.value,
         "primaryImageOfPage": {
-          "@id": `https://twoja-kolorowanka.pl${doc.value?.image || '/img/heroImg1.jpg'}`
+          "@id": fullPrimaryImg
         },
         "datePublished": doc.value?.date || "2024-01-01",
-        "dateModified": "2025-06-30",
+        // Bez daty na sztywno: zmyślona "świeżość" wspólna dla wszystkich stron jest gorsza niż brak pola.
+        ...((doc.value?.dateModified || doc.value?.date)
+          ? { "dateModified": doc.value.dateModified || doc.value.date }
+          : {}),
         "inLanguage": "pl-PL",
          ...(isLeaf.value && doc.value?.image && doc.value?.pdf
         ? {
             mainEntity: [
               {
                 "@type": "ImageObject",
-                "@id": `https://twoja-kolorowanka.pl${doc.value.image}`
+                "@id": fullPrimaryImg
               },
               {
                 "@type": "CreativeWork",
                 "name": doc.value.title,
-                "url": `https://twoja-kolorowanka.pl${doc.value.pdf}`
+                "url": `https://twoja-kolorowanka.pl${fixImageUrl(doc.value.pdf)}`
               }
             ]
           }
@@ -288,14 +311,14 @@ useHead(() => {
       },
       {
         "@type": "ImageObject",
-        "@id": `https://twoja-kolorowanka.pl${doc.value?.image || '/img/heroImg1.jpg'}`,
-        "url": `https://twoja-kolorowanka.pl${doc.value?.image || '/img/heroImg1.jpg'}`,
-        "contentUrl": `https://twoja-kolorowanka.pl${doc.value?.image || '/img/heroImg1.jpg'}`,
-        "caption": doc.value?.title || "Kolorowanki zwierzęta do druku"
+        "@id": fullPrimaryImg,
+        "url": fullPrimaryImg,
+        "contentUrl": fullPrimaryImg,
+        "caption": doc.value?.alt || doc.value?.title || "Kolorowanki do druku"
       },
       {
         "@type": "BreadcrumbList",
-        "@id": `https://twoja-kolorowanka.pl${currentPath}/#breadcrumb`,
+        "@id": `${pageUrl}#breadcrumb`,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -305,10 +328,14 @@ useHead(() => {
           },
           ...slug.map((segment, index) => {
             const fullPath = '/' + slug.slice(0, index + 1).join('/');
+            const isLast = index === slug.length - 1;
+            const name = (isLast && !isLeaf.value && doc.value?.categoryName)
+              ? doc.value.categoryName
+              : formatBreadcrumbName(segment);
             return {
               "@type": "ListItem",
               "position": index + 2,
-              "name": decodeURIComponent(segment),
+              "name": name,
               "item": `https://twoja-kolorowanka.pl${fullPath}/`
             };
           })
@@ -318,7 +345,7 @@ useHead(() => {
           ? [
               {
                 "@type": "FAQPage",
-                "@id": `https://twoja-kolorowanka.pl${currentPath}/#faq`,
+                "@id": `${pageUrl}#faq`,
                 "mainEntity": doc.value.faqs.map(faq => ({
                   "@type": "Question",
                   "name": faq.question,
@@ -348,18 +375,17 @@ useHead(() => {
         <h1
           v-if="doc && isLeaf"
           class=" text-tertiary-500 mt-4 sm:mt-8 md:mt-16 font-modak text-4xl md:text-7xl flex gap-1 flex-wrap"
-          :aria-label="fullTitle"
         >
-          {{ doc?.description }}
+          {{ doc?.description || fullTitle }}
         </h1>
         <div class="flex flex-col md:flex-row items-start md:items-center justify-between">
           <Breadcrumbs />
           <NuxtLink
             v-if="isLeaf"
-            :to="slug.length > 1 ? `/${slug.slice(0, -1).join('/')}` : '/'"
+            :to="slug.length > 1 ? `/${slug.slice(0, -1).join('/')}/` : '/'"
             class="flex items-center gap-2 mb-6 bg-white border rounded px-4 py-2 hover:bg-gray-100"
           >
-            <img src="/vectors/return.svg" class="w-16 h-16" alt="Koloruj online" />
+            <img src="/vectors/return.svg" class="w-16 h-16" alt="Powrót do kategorii" />
             Powrót
           </NuxtLink>
         </div>
@@ -367,7 +393,7 @@ useHead(() => {
       </UContainer>
     </div>
     <template v-if="!isLeaf">
-      <Hero :hero-img1="doc?.heroImg1" :hero-img2="doc?.heroImg2" :description="doc?.description" :h1="{firstPartTitle: doc?.h1First, seccondPartTitle: doc?.h1Sec}" isCategory />
+      <Hero :hero-img1="fixImageUrl(doc?.heroImg1) || undefined" :hero-img2="fixImageUrl(doc?.heroImg2) || undefined" :alt="doc?.alt || doc?.title" :description="doc?.description" :h1="{firstPartTitle: doc?.h1First, seccondPartTitle: doc?.h1Sec}" isCategory />
       <UContainer>
            <CategoryGallery v-if="childrenCategories.length" class="mb-8" :items="childrenCategories" slugHandler/>
 <template v-for="(block, i) in h2Blocks" :key="i">

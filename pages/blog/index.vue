@@ -10,7 +10,7 @@ useSeoMeta({
   description: 'Porady, inspiracje i pomysły na kreatywne zabawy z dziećmi. Dowiedz się, jak kolorowanie wspiera rozwój Twojego dziecka.',
   ogTitle: 'Blog — Twoja Kolorowanka',
   ogDescription: 'Porady, inspiracje i pomysły na kreatywne zabawy z dziećmi.',
-  ogImage: '/og-blog.jpg',
+  ogImage: 'https://twoja-kolorowanka.pl/logo-1.webp',
   ogType: 'website',
 })
 
