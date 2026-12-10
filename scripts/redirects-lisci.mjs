@@ -7,7 +7,7 @@
 // Jak to działa: reguła Netlify BEZ `force` nie przesłania istniejących plików, więc
 // `/pojazdy/pociagi/*` łapie wyłącznie adresy, których już nie ma — istniejące liście
 // serwują się normalnie. Dzięki temu nie trzeba prowadzić listy usuniętych numerów:
-// wystarczy jedna reguła na kategorię, a plik odtwarza się z `content/` przy każdym buildzie.
+// wystarczą dwie reguły na kategorię, a plik odtwarza się z `content/` przy każdym buildzie.
 //
 // Plik `_redirects` jest czytany PRZED regułami z netlify.toml, więc te reguły wyprzedzają
 // końcowe `/* -> /404.html`. Reguły z `force` w netlify.toml (host netlify.app, /myszki/)
@@ -34,7 +34,11 @@ kategorie.sort()
 const linie = [
   '# WYGENEROWANE przez scripts/redirects-lisci.mjs przy buildzie — nie edytować ręcznie.',
   '# Nieistniejący adres w kategorii (usunięty liść, stary PDF) -> 301 na kategorię.',
-  ...kategorie.map(k => `${k}/*  ${k}/  301`),
+  // Dwie reguły na kategorię i celowo BEZ samego `/kategoria/*`: taki wzorzec obejmuje też
+  // adres docelowy (`/kategoria/`), a regułę, której cel pasuje do jej własnego wzorca,
+  // Netlify pomija jako pętlę — sprawdzone na podglądzie, usunięty liść dalej dawał 404.
+  // `:n` wymaga niepustego segmentu, więc sama kategoria pod wzorzec nie podpada.
+  ...kategorie.flatMap(k => [`${k}/:n  ${k}/  301`, `${k}/:n/*  ${k}/  301`]),
   '',
 ]
 writeFileSync(join(ROOT, 'public', '_redirects'), linie.join('\n'))
