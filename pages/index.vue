@@ -383,6 +383,32 @@ const galleryItems = ref([
 
 
 
+// Spis wszystkich kategorii. Kafle powyżej są wybrane ręcznie i obejmują ok. 40 z ponad
+// 100 stron kategorii — reszta nie miała ze strony głównej żadnego linku, choć to stąd
+// płynie najwięcej „siły" domeny. Spis buduje się z `content/`, więc nowa kategoria
+// trafia tu sama, bez dopisywania kafla.
+const { data: spisRaw } = await useAsyncData('spis-kategorii', () =>
+  queryContent()
+    .where({ _path: { $regex: '^/[^/]+(/[^/]+)?$' } })
+    .only(['_path', 'categoryName'])
+    .find())
+const spisKategorii = computed(() => {
+  const strony = (spisRaw.value || [])
+    // liście (numer na końcu), blog i duplikat /myszki/ (ma 301) do spisu nie należą
+    .filter(d => !/\/[0-9]+$/.test(d._path) && !/^\/(myszki|blog)(\/|$)/.test(d._path))
+  const nazwa = d => d.categoryName || formatBreadcrumbName(d._path.split('/').pop())
+  const huby = strony.filter(d => d._path.split('/').length === 2)
+    .sort((a, b) => nazwa(a).localeCompare(nazwa(b), 'pl'))
+  return huby.map(h => ({
+    nazwa: nazwa(h),
+    url: withTrailingSlash(h._path),
+    dzieci: strony
+      .filter(d => d._path.startsWith(h._path + '/'))
+      .map(d => ({ nazwa: nazwa(d), url: withTrailingSlash(d._path) }))
+      .sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl')),
+  }))
+})
+
 const galleryVariantsList = computed(() => [
   galleryItems.value.slice(0, 8),
   galleryItems.value.slice(8, 16),
@@ -441,6 +467,27 @@ const galleryVariantsList = computed(() => [
 
          <CategoryGallery v-if="galleryVariantsList[i]?.length" :items="galleryVariantsList[i]" />
       </div>
+    </UContainer>
+
+    <!-- Spis wszystkich kategorii -->
+    <UContainer v-if="spisKategorii.length" class="mb-12">
+      <Heading
+        text="Wszystkie kategorie kolorowanek"
+        as="h2"
+        backgroundColor="bg-sec-500"
+        fontSize="text-xl sm:text-3xl"
+        textColor="text-white"
+      />
+      <nav aria-label="Wszystkie kategorie kolorowanek" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-6 px-4 lg:px-8">
+        <div v-for="hub in spisKategorii" :key="hub.url">
+          <NuxtLink :to="hub.url" class="font-bold text-lg hover:underline">{{ hub.nazwa }}</NuxtLink>
+          <ul v-if="hub.dzieci.length" class="mt-1 space-y-1">
+            <li v-for="d in hub.dzieci" :key="d.url">
+              <NuxtLink :to="d.url" class="font-light hover:underline">{{ d.nazwa }}</NuxtLink>
+            </li>
+          </ul>
+        </div>
+      </nav>
     </UContainer>
     <!-- Newsletter -->
     <NewsletterSection />
