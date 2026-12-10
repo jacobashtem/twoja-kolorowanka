@@ -1,4 +1,8 @@
+# Edytor /koloruj/ celowo NIE jest tu zablokowany. Disallow zabrania robotowi wejscia,
+# wiec nigdy nie widzial naglowka `X-Robots-Tag: noindex` z netlify.toml — i 135 adresow
+# edytora trafilo do indeksu Google "na slepo" (z linkow, bez tresci). Zeby strona
+# wypadla z indeksu, robot musi moc ja odwiedzic i przeczytac noindex.
 User-agent: *
-Disallow: /koloruj/
+Allow: /
 Sitemap: https://twoja-kolorowanka.pl/sitemap.xml
 Sitemap: https://twoja-kolorowanka.pl/sitemap-images.xml
