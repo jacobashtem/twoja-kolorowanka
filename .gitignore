@@ -56,6 +56,8 @@ license-*.pdf
 # odpalana w `pnpm build` przed `nuxt generate`. Pół megabajta generowanego XML-a
 # w historii repo nie wnosi nic, czego nie da się odtworzyć jedną komendą.
 public/sitemap-images.xml
+# Generowane przy buildzie przez scripts/redirects-lisci.mjs
+public/_redirects
 
 # Local Netlify folder
 .netlify
