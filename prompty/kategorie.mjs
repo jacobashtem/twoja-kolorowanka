@@ -2034,6 +2034,83 @@ export const KATEGORIE = {
   // Dom to budynek — stoi w krajobrazie, nie rośnie w doniczce.
   'dom':                       { warianty: [], sceny: SCENY.krajobraz,grubosc: DLA_DZIECKA, format: 'poziom' },
   'telefon':                   { warianty: [], sceny: SCENY.przedmiot,grubosc: DLA_DZIECKA, format: 'pion' },
+  // MIKOŁAJ (Delfina, 2026-12-11) — NOWA kategoria, bez liści ze stocka. Jeden bohater,
+  // więc oś wariantu to POZA I REKWIZYT (jak przy sercu: to, co dochodzi do sylwetki),
+  // a choinka, kominek, komin i warsztat siedzą w puli scen `mikolajowe`.
+  // SĄSIEDZI: `swiateczne` (Mikołaj trzyma worek oburącz / w fotelu z kubkiem / z dzwonkiem)
+  // i `pory-roku/zima` → `swieta` (worek przez ramię / sanie z jednym reniferem) — tych
+  // sześciu odsłon tu NIE MA. Strona obiecuje renifery i elfy, więc dwa warianty (3, 4)
+  // świadomie mają drugą istotę w kadrze; jeśli wyjdą źle, wypadają w selekcji.
+  // Wariant 11 to św. Mikołaj biskup (6 grudnia, ciekawostka na stronie) — kotwicą jest
+  // mitra i pastorał, bez słowa „Santa", inaczej model narysuje czapkę z pomponem.
+  // Bez kolorów („red suit" to token do zamalowania), bez listów i napisów.
+  'mikolaj': {
+    warianty: [
+      'Santa Claus with a long curly beard pulling a wrapped present out of a big open sack at his feet, full body fills the frame',
+      'Santa Claus sitting in a wooden sleigh with curled runners and holding the reins, wrapped presents piled behind him',
+      'Santa Claus feeding a carrot to a reindeer with tall branching antlers and a harness with round bells, full body fills the frame',
+      'Santa Claus bending down to take a wrapped present from a little elf in a pointed hat and curly-toed shoes, full body fills the frame',
+      'Santa Claus carrying a tall wobbling stack of four gift boxes in both arms, full body fills the frame',
+      'Santa Claus waving one hand and leaning on a giant candy cane like a walking stick, full body fills the frame',
+      'a big smiling Santa Claus face with a fluffy curly beard, round cheeks, small round glasses and a hat with a pompom tipped to one side',
+      'Santa Claus tiptoeing with one finger to his lips and a small sack on his back, full body fills the frame',
+      'Santa Claus laughing with both hands on his round belly and his head thrown back, full body fills the frame',
+      'Santa Claus holding a lantern in one hand and carrying a small fir tree over his shoulder, full body fills the frame',
+      'Saint Nicholas as a kind old bishop with a long beard, a tall pointed mitre and a long cloak, holding a curled crosier staff and a small gift box, full body fills the frame',
+      'Santa Claus kneeling on one knee and setting a gift box with a big bow down on the ground, full body fills the frame'
+    ],
+    biale: 'white boots, white belt, white gloves, white sky',
+    sceny: SCENY.mikolajowe, grubosc: DLA_DZIECKA, format: 'pion'
+  },
+  // ŚWIĄTECZNE (Delfina, 2026-12-11) — NOWA kategoria, bez liści ze stocka do wzorowania.
+  // Strona obiecuje: Mikołaja z workiem, renifery, elfy, aniołki, sanie, choinki, bombki,
+  // wieńce, prezenty, bałwanki i zimowe scenki. Dwa światy, dwa zestawy (jak halloween):
+  //   • główny — BOHATEROWIE świąt, każdy z inną sylwetką
+  //   • `ozdoby` — choinka, bombki, wieniec, pierniki: rzeczy dla malucha i na wycinanki
+  // SĄSIAD to `pory-roku/zima` → zestaw `swieta` (już na produkcji). Te same motywy są tu
+  // w INNYCH odsłonach: Mikołaj w fotelu i z dzwonkiem, sanie bez pasażera, renifer
+  // w uprzęży, bałwan w czapce Mikołaja — żeby dwie kategorie nie miały bliźniaków.
+  // Prezenty wchodzą sceną i saniami; samo pudełko to `zabawki/prezenty`.
+  // Mikołaj generyczny, renifer BEZ czerwonego nosa (cudza postać), żadnych napisów
+  // (list do Mikołaja odpadł — litery wychodzą śmieciowe). Renifer zakotwiczony jak
+  // w zimie: kryza sierści pod szyją i szerokie racice, inaczej wychodzi jeleń.
+  // Postacie ludzkie: jedna w kadrze, `full body fills the frame`.
+  'swiateczne': {
+    warianty: [
+      'Santa Claus with a long curly beard and a fur-trimmed hat holding a big sack of presents with both hands, full body fills the frame',
+      'Santa Claus with a round belly and a wide belt sitting in a big armchair with a mug in his hand and slippers on his feet, full body fills the frame',
+      'Santa Claus with a fluffy beard ringing a big handbell with one arm raised high, full body fills the frame',
+      'a reindeer with tall branching antlers, a thick shaggy ruff of fur under its neck and broad round hooves, wearing a harness with round bells',
+      'a baby reindeer with small antlers and broad round hooves sitting down, a string of big round lights tangled in its antlers',
+      'a little Christmas elf in a pointed hat with a bell and curly-toed shoes painting a wooden toy horse with a brush, full body fills the frame',
+      'a little angel with round feathered wings and a halo ring singing from an open songbook, full body fills the frame',
+      'a snowman of three stacked snowballs wearing a Santa hat with a pompom and a knitted scarf, holding a wrapped present in its twig arms',
+      'a wooden sleigh with curled runners piled high with wrapped presents and a big sack, a row of round bells along its side',
+      'a carol singer child in a bobble hat and a long scarf carrying a big star on a pole, full body fills the frame',
+      'a teddy bear in a Santa hat and a knitted scarf sitting and hugging a wrapped present',
+      'a kitten in a Santa hat sitting inside a big Christmas stocking, with only its head and front paws showing'
+    ],
+    biale: 'white boots, white belt, white sky',
+    sceny: SCENY.wigilijne, grubosc: DLA_DZIECKA, format: 'pion',
+    zestawy: {
+      ozdoby: {
+        warianty: [
+          'a Christmas tree with three tiers of branches, round baubles, a zigzag garland and a big star on top',
+          'a small Christmas tree in a round pot decorated with ribbon bows and candy canes, a star on top',
+          'a big round Christmas bauble hanging from a fir twig, decorated with a band of stars and a ribbon bow on top',
+          'three Christmas baubles of different shapes hanging on ribbons in a row, one round, one teardrop and one star-shaped',
+          'a round Christmas wreath of fir branches with pine cones, round berries and a wide ribbon bow at the bottom',
+          'a Christmas stocking with a fluffy cuff stuffed with a candy cane, a teddy bear and a small gift box',
+          'a gingerbread man cookie with icing buttons, wavy icing trim on its arms and legs and a bow tie',
+          'a gingerbread house with icing trim along the roof, a candy-cane door frame and round sweets on the walls',
+          'two candy canes crossed and tied together with a big ribbon bow and a sprig of holly',
+          'a big Christmas bell with a ribbon bow and a sprig of holly leaves with round berries on top',
+          'a tall candle in a holder ringed with fir twigs, round baubles and a ribbon bow',
+          'a small wooden nativity stable with a thatched roof and an empty manger full of straw, a big star shining above'
+        ]
+      }
+    }
+  },
   // KREDKA (Delfina, 2026-12-02) — warianty wzorowane na obecnych liściach ze stocka
   // (obejrzane miniatury 13 z 49). Tam są: pojedyncza kredka świecowa w papierku,
   // pojedynczy ołówek/kredka ołówkowa, kredka albo ołówek z buzią, rząd pięciu kredek,
