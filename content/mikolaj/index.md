@@ -7,9 +7,9 @@ tags: [mikołaj, święty-mikołaj, boże-narodzenie, święta, prezenty]
 alt: "kolorowanki Mikołaj do druku"
 h1First: Kolorowanki Mikołaj
 h1Sec: do druku PDF
-heroImg1: "/mikolaj/1/mikolaj-1.svg"
-heroImg2: "/mikolaj/2/mikolaj-2.svg"
-image: "/mikolaj/1/mikolaj-1.svg"
+heroImg1: "/mikolaj/16/mikolaj-16.svg"
+heroImg2: "/mikolaj/8/mikolaj-8.svg"
+image: "/mikolaj/16/mikolaj-16.svg"
 keywords: "kolorowanki Mikołaj, Święty Mikołaj, kolorowanka Mikołaj, Mikołaj do druku, kolorowanki świąteczne"
 robots: "index, follow"
 schemaType: "CollectionPage"
