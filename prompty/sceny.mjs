@@ -1211,6 +1211,46 @@ export const SCENY = {
     'among snow-covered fir trees with a lantern hanging on a branch'
   ],
 
+  // `wigilijne` — pula własna kategorii `swiateczne` (Delfina, 2026-12-11). Dwanaście scen,
+  // TRZY NA BIAŁYM TLE (1–3), różnie sformułowane. Wszystkie przyimkowe, bo połowa
+  // wariantów to rzeczy (choinka, bombka, wieniec), które nigdzie nie idą.
+  // Bez kominka z ogniem (płomienie = lita czerń), bez skarpet i wieńca na drzwiach
+  // (są wariantami), śnieg zawsze „a few big snowflakes".
+  wigilijne: [
+    'alone on a plain white background',
+    'centred on an empty white page with a few big snowflakes around it',
+    'on a plain white background with a few big stars and holly leaves around it',
+    'among wrapped presents with big ribbon bows',
+    'under a garland of fir branches with round baubles and bows',
+    'in the snow with a few big snowflakes and two small fir trees',
+    'under a sky with one big shining star and a few small stars',
+    'next to a small table with a plate of cookies and a mug',
+    'in a snowy village square with a tall decorated tree in the distance',
+    'beside a frosted window with a candle on the sill',
+    'in front of a snowy cottage with a round window and a lantern by the door',
+    'under a string of big round lights hung between two posts'
+  ],
+
+  // `mikolajowe` — pula własna kategorii `mikolaj` (Delfina, 2026-12-11). Tu MIEJSCE
+  // niesie to, co strona obiecuje (choinka, kominek, komin, warsztat), bo wariant to zawsze
+  // ten sam bohater w innej pozie. Trzy na białym tle (1–3), różnie sformułowane.
+  // Kominek bez słowa o ogniu (płomienie = lita czerń). Bez drogowskazu „North Pole"
+  // i bez listów — litery wychodzą śmieciowe.
+  mikolajowe: [
+    'alone on a plain white background',
+    'on a plain white background with a few big snowflakes around',
+    'on a plain white background with a few big stars and small gift boxes around',
+    'beside a decorated Christmas tree with round baubles and a star on top',
+    'beside a fireplace with stockings hanging from the mantel',
+    'on a snowy roof beside a brick chimney under a few small stars',
+    'in the snow among fir trees with a few big snowflakes',
+    'in front of a snowy cottage with a round window and a wreath on the door',
+    'in a toy workshop with shelves of toys and a wooden workbench',
+    'under a crescent moon with a few small stars over snowy rooftops',
+    'next to a small table with a plate of cookies and a glass of milk',
+    'beside a pile of wrapped presents and a big sack tied with a cord'
+  ],
+
   krajobraz: [
     'on a path winding between trees',
     'beside a pond ringed with reeds',

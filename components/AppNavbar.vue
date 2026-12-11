@@ -130,6 +130,14 @@ const categoryLinks = [
     name: 'Telefon',
     slug: 'telefon',
   },
+  {
+    name: 'Świąteczne',
+    slug: 'swiateczne',
+  },
+  {
+    name: 'Mikołaj',
+    slug: 'mikolaj',
+  },
     {
     name: 'Kredka',
     slug: 'kredka',
